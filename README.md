@@ -49,6 +49,18 @@ replace later edits to deck.json. Keep intentional edits in the source JSON.
 
 GitHub Pages publishes the `site/` directory through the included workflow.
 
+### PDF download
+
+`site/downloads/Wuerzburg-LifeScience-2026-all-builds.pdf` includes all 141
+reveal states, searchable vector text, clickable text references, and a
+bookmark for each logical slide. It is approximately 20.6 MB.
+
+`scripts/export_pdf.py` regenerates it from deck.json and the same artwork
+assets, using ReportLab and Pillow. It currently uses the original Helvetica,
+Arial and Menlo fonts installed with macOS. Opaque artwork uses high-quality
+4:4:4 JPEG at its full web resolution; transparent artwork retains its alpha
+channel. Font and placement edits in deck.json carry into the PDF.
+
 Validation helpers check active-slide coverage, source paragraphs, every
 reveal, backwards navigation and deep links. `render_review.cjs` uses Sharp
 to render the same native SVG objects for visual review. `compare_source.py`
