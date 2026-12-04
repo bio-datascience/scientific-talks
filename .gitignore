@@ -1,5 +1,5 @@
 .DS_Store
-assets/
-work/
+/assets/
+/work/
 scripts/__pycache__/
 node_modules/
