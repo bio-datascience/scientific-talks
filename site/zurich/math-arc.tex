@@ -1,0 +1,352 @@
+% Zurich mathematical arc: generated from deck.json.
+% LaTeX fragment: include with amsmath, amssymb; no standalone document wrapper.
+% Authored equations remain editable in deck.json. Original figure lettering is unchanged.
+
+\section*{Community modeling : 14 min}
+% slide-005 — Predicting an outcome from compositional data
+\subsection*{Predicting an outcome from compositional data}
+\begin{equation}
+y_i=\beta_0+\sum_{j=1}^p\beta_j\log x_{ij}+\varepsilon_i,\qquad\mathbf1^\top\beta=0.
+\label{eq:slide-005-1}
+\end{equation}
+\begin{equation}
+\min_{\beta_0,\beta:\,\mathbf1^\top\beta=0}\frac{1}{2n}\|y-\beta_0\mathbf1-L\beta\|_2^2+\lambda\|\beta\|_1,\qquad L=\log X.
+\label{eq:slide-005-2}
+\end{equation}
+
+% slide-006 — Compositional data on the simplex
+\subsection*{Compositional data on the simplex}
+\begin{equation}
+x=(0.2,0.3,0.5)^\top
+\label{eq:slide-006-1}
+\end{equation}
+\begin{equation}
+\Delta^{p-1}=\{x\in\mathbb R_{\ge0}^p:\ \mathbf1^\top x=1\},\qquad p=3.
+\label{eq:slide-006-2}
+\end{equation}
+
+% slide-009 — Interaction models on the simplex
+\subsection*{Interaction models on the simplex}
+\begin{equation}
+p(x)\propto\left(\prod_j x_j^{\eta_j}\right)\exp\!\left(-\tfrac12x^\top Kx\right).
+\label{eq:slide-009-1}
+\end{equation}
+
+% slide-010 — cosmoDA: model dependence when testing abundance
+\subsection*{cosmoDA: model dependence when testing abundance}
+\begin{equation}
+p(x\mid v)\propto\exp\!\left\{-\frac1{2a}(x^a)^\top Kx^a+\frac1b(\eta_0+v\eta_1)^\top x^b\right\}.
+\label{eq:slide-010-1}
+\end{equation}
+\begin{equation}
+\widehat\theta\in\arg\min_\theta\ \widehat L_{\rm SM}(\theta)+\lambda\|\operatorname{vec}(K_{\rm off})\|_1.
+\label{eq:slide-010-2}
+\end{equation}
+
+% slide-015 — Classification with selected log-ratios
+\subsection*{Classification with selected log-ratios}
+\begin{equation}
+r_{i,(k,\ell)}=\log\frac{g_k(x_i)}{g_\ell(x_i)}
+\label{eq:slide-015-1}
+\end{equation}
+\begin{equation}
+\Pr(y_i=1\mid x_i,v_i)=\operatorname{logit}^{-1}\!\left(b_0+r_i^\top b+v_i^\top\gamma\right).
+\label{eq:slide-015-2}
+\end{equation}
+
+% slide-018 — Predicting ocean depth zones
+\subsection*{Predicting ocean depth zones}
+\begin{equation}
+\log\frac{\operatorname{gm}(\mathrm{Cyanobacteria})}{\operatorname{gm}(\mathrm{Deltaproteobacteria})}
+\label{eq:slide-018-1}
+\end{equation}
+
+\section*{MolE $\to$ DGrowthR $\to$ DStressR : 11 min}
+% slide-024 — MolE: learn a reusable molecular representation
+\subsection*{MolE: learn a reusable molecular representation}
+\begin{equation}
+\mathcal G^{A},\mathcal G^{B}\longmapsto z^{A},z^{B},\qquad\mathcal C_{k\ell}=\operatorname{corr}_{\rm batch}(z_k^A,z_\ell^B).
+\label{eq:slide-024-1}
+\end{equation}
+\begin{equation}
+\mathcal L_{\rm BT}=\sum_k(1-\mathcal C_{kk})^2+\lambda\sum_{k\ne\ell}\mathcal C_{k\ell}^2.
+\label{eq:slide-024-2}
+\end{equation}
+
+% slide-029 — DGrowthR: model the growth trajectory
+\subsection*{DGrowthR: model the growth trajectory}
+\begin{equation}
+y_{ri}=x(t_{ri})+\varepsilon_{ri},\qquad\varepsilon_{ri}\sim N(0,\sigma^2g).
+\label{eq:slide-029-1}
+\end{equation}
+\begin{equation}
+x\sim\mathcal{GP}(0,\sigma^2k_d),\qquad k_d(t,t^\prime)=\exp[-(t-t^\prime)^2/d].
+\label{eq:slide-029-2}
+\end{equation}
+\begin{equation}
+\widehat x(t)=k_t^\top C^{-1}y,\qquad C_{ab}=k_d(t_a,t_b)+g\,\mathbf1\{a=b\}.
+\label{eq:slide-029-3}
+\end{equation}
+
+% slide-030 — DGrowthR: inference on differential growth
+\subsection*{DGrowthR: inference on differential growth}
+\begin{equation}
+k_1((t,z),(t^\prime,z^\prime))=\exp[-(t-t^\prime)^2/d_t-(z-z^\prime)^2/d_z].
+\label{eq:slide-030-1}
+\end{equation}
+\begin{equation}
+T_{\rm obs}=\ell_1-\ell_0,\qquad\widehat p=\frac{1+\sum_{b=1}^{B}\mathbf1\{T_b\ge T_{\rm obs}\}}{B+1}.
+\label{eq:slide-030-2}
+\end{equation}
+
+% slide-032 — DStressR: construct and model the response
+\subsection*{DStressR: construct and model the response}
+\begin{equation}
+y_i=L_i-\alpha_{a_i}G_i.
+\label{eq:slide-032-1}
+\end{equation}
+\begin{equation}
+y_i^\star=\mu_a+\delta_{a,j_i}+v_i^\top\gamma_a+\varepsilon_i,\qquad\delta_{a0}=0.
+\label{eq:slide-032-2}
+\end{equation}
+
+% slide-033 — DStressR: distinguish the inferential targets
+\subsection*{DStressR: distinguish the inferential targets}
+\begin{equation}
+\Delta y_{aj}^{\rm tot}=\mu_y(a,j;v^\star)-\mu_y(a,0;v^\star)=\delta_{aj}.
+\label{eq:slide-033-1}
+\end{equation}
+\begin{equation}
+\Delta y_{aj}^{\rm rel}=\Delta y_{aj}^{\rm tot}-\frac1{n_\star}\sum_{b\in\mathcal A_\star}\Delta y_{bj}^{\rm tot}.
+\label{eq:slide-033-2}
+\end{equation}
+
+\section*{Single cell $\to$ biofilm $\to$ spatial transcriptomics : 13 min}
+% slide-037 — BacSC: dimensionality reduction via count splitting
+\subsection*{BacSC: dimensionality reduction via count splitting}
+\begin{equation}
+X_{ij}\sim\operatorname{Poi}(\lambda_{ij}),\quad X^{\rm tr}_{ij}\mid X_{ij}\sim\operatorname{Bin}(X_{ij},\rho),
+\label{eq:slide-037-1}
+\end{equation}
+\begin{equation}
+X^{\rm te}_{ij}=X_{ij}-X^{\rm tr}_{ij}.
+\label{eq:slide-037-2}
+\end{equation}
+\begin{equation}
+X^{\rm tr}_{ij}\sim\operatorname{Poi}(\rho\lambda_{ij}),\quad X^{\rm te}_{ij}\sim\operatorname{Poi}((1-\rho)\lambda_{ij}),
+\label{eq:slide-037-3}
+\end{equation}
+\begin{equation}
+X^{\rm tr}_{ij}\perp X^{\rm te}_{ij}.
+\label{eq:slide-037-4}
+\end{equation}
+
+% slide-038 — BacSC: select the SVD dimension
+\subsection*{BacSC: select the SVD dimension}
+\begin{equation}
+Y^{\rm tr}=UDV^\top,\qquad\widehat Y_r=U_{:,1:r}D_{1:r,1:r}V_{:,1:r}^\top.
+\label{eq:slide-038-1}
+\end{equation}
+\begin{equation}
+L(r)=\|Y^{\rm te}-\widehat Y_r\|_F^2,\qquad\widehat r\in\arg\min_{r\in\{1,\ldots,20\}}L(r).
+\label{eq:slide-038-2}
+\end{equation}
+
+% slide-043 — biscot: Gaussian mixtures represent cytograms
+\subsection*{biscot: Gaussian mixtures represent cytograms}
+\begin{equation}
+P=\sum_{k=1}^{K}\pi_k\mathcal N(\mu_k,\Sigma_k),\qquad\pi_k\ge0,\quad\sum_k\pi_k=1.
+\label{eq:slide-043-1}
+\end{equation}
+
+% slide-044 — biscot: transport between Gaussian components
+\subsection*{biscot: transport between Gaussian components}
+\begin{equation}
+C_{k\ell}=W_2^2\!\left(N(\mu_k,\Sigma_k),N(\nu_\ell,\Lambda_\ell)\right)
+\label{eq:slide-044-1}
+\end{equation}
+\begin{equation}
+=\|\mu_k-\nu_\ell\|_2^2+\operatorname{tr}[\Sigma_k+\Lambda_\ell-2(\Sigma_k^{1/2}\Lambda_\ell\Sigma_k^{1/2})^{1/2}].
+\label{eq:slide-044-2}
+\end{equation}
+\begin{equation}
+\min_{\Gamma\ge0}\langle C,\Gamma\rangle,\qquad\Gamma\mathbf1=\pi,\quad\Gamma^\top\mathbf1=\omega.
+\label{eq:slide-044-3}
+\end{equation}
+
+\section*{Single cell $\to$ biofilm $\to$ spatial transcriptomics : 14 min}
+% slide-046 — From compositional dependence to spatial interaction
+\subsection*{From compositional dependence to spatial interaction}
+\begin{equation}
+S(u,c)=\sum_{(v,m)\in\mathcal X}\varphi_\theta(\|u-v\|,c,m)
+\label{eq:slide-046-1}
+\end{equation}
+\begin{equation}
+\nabla_x\log p_\theta(x)=\nabla_x\log q_\theta(x)
+\label{eq:slide-046-2}
+\end{equation}
+\begin{equation}
+\lambda^*(u,c\mid\mathcal X)=\frac{q_\theta(\mathcal X\cup\{(u,c)\})}{q_\theta(\mathcal X)}
+\label{eq:slide-046-3}
+\end{equation}
+
+\section*{Single cell $\to$ biofilm $\to$ spatial transcriptomics : 13 min}
+% slide-047 — Model: trend, marks and local interactions
+\subsection*{Model: trend, marks and local interactions}
+\begin{equation}
+\lambda_c(u)=\exp f_{\rm ground}(u)\;\operatorname{softmax}_c f_{\rm marks}(u).
+\label{eq:slide-047-1}
+\end{equation}
+\begin{equation}
+S(u,c\mid\mathcal X)=\sum_{(v,m)\in\mathcal X}\varphi_\theta(\|u-v\|,c,m).
+\label{eq:slide-047-2}
+\end{equation}
+\begin{equation}
+\lambda^*(u,c\mid\mathcal X)=\mathbf1\{u\in S_c\}\lambda_c(u)\exp\{g(S)-\kappa_{\rm hc}h_{\rm hc}\}.
+\label{eq:slide-047-3}
+\end{equation}
+
+% slide-048 — Fit the conditional intensity on the admissible domains
+\subsection*{Fit the conditional intensity on the admissible domains}
+\begin{equation}
+\ell_{\rm PL}=\sum_{(u,c)\in\mathcal X}\log\lambda^*(u,c\mid\mathcal X\setminus\{(u,c)\})
+\label{eq:slide-048-1}
+\end{equation}
+\begin{equation}
+\phantom{\ell_{\rm PL}=}-\sum_c\int_{S_c}\lambda^*(v,c\mid\mathcal X)\,dv.
+\label{eq:slide-048-2}
+\end{equation}
+
+\section*{Appendix : compositional modeling}
+% slide-053 — c-lasso: sparse estimation with constraints
+\subsection*{c-lasso: sparse estimation with constraints}
+\begin{equation}
+\min_{\beta:\,C\beta=0}\;\frac{\|y-L\beta\|_2^2}{2n}+\lambda\|\beta\|_1,\qquad L=\log X.
+\label{eq:slide-053-1}
+\end{equation}
+\begin{equation}
+\min_{\beta,\sigma>0}\;\frac{\|y-L\beta\|_2^2}{2n\sigma}+\frac\sigma2+\lambda\|\beta\|_1\quad\text{s.t. }C\beta=0.
+\label{eq:slide-053-2}
+\end{equation}
+
+% slide-054 — Tree-aggregated predictive modelling (trac)
+\subsection*{Tree-aggregated predictive modelling (trac)}
+\begin{equation}
+A_{jk}=\mathbf1\{j\in D_k\},\qquad n_k=|D_k|,\qquad M=A\,\operatorname{diag}(n_k^{-1}).
+\label{eq:slide-054-1}
+\end{equation}
+\begin{equation}
+g_k(x)=\left(\prod_{j\in D_k}x_j\right)^{1/n_k},\qquad G=LM,\quad L=\log X.
+\label{eq:slide-054-2}
+\end{equation}
+\begin{equation}
+\beta=M\alpha,\quad\mathbf1^\top M=\mathbf1^\top,\quad\mathbf1^\top\alpha=0,\quad\omega_k=n_k^{-a}.
+\label{eq:slide-054-3}
+\end{equation}
+\begin{equation}
+\min_{\alpha:\,\mathbf1^\top\alpha=0}\frac1{2n}\|y-G\alpha\|_2^2+\lambda\sum_k\omega_k|\alpha_k|.
+\label{eq:slide-054-4}
+\end{equation}
+
+% slide-055 — trac-m: screening and interpretable log-ratios
+\subsection*{trac-m: screening and interpretable log-ratios}
+\begin{equation}
+\eta_i=\alpha_0+g_i^\top\alpha+v_i^\top\gamma,\qquad\ell_{\rm sh}(t)=(1-t)_+^2.
+\label{eq:slide-055-1}
+\end{equation}
+\begin{equation}
+\min\;\frac1{n_{\rm tr}}\sum_{i\in\mathcal D_{\rm tr}}\ell_{\rm sh}(y_i\eta_i)+\lambda(\|\omega\odot\alpha\|_1+w_1\|\gamma\|_1)
+\label{eq:slide-055-2}
+\end{equation}
+\begin{equation}
+\text{s.t. }\mathbf1^\top\alpha=0;\qquad R_{i,(l,m)}=G_{il}-G_{im}.
+\label{eq:slide-055-3}
+\end{equation}
+
+% slide-056 — trac-m: select ratios, then estimate associations
+\subsection*{trac-m: select ratios, then estimate associations}
+\begin{equation}
+\eta_i^{(2)}=b_0+r_i^\top b+v_i^\top\gamma,\qquad\ell_{\log}(t)=\log(1+e^{-t}).
+\label{eq:slide-056-1}
+\end{equation}
+\begin{equation}
+\min_{b_0,b,\gamma}\frac1{n_{\rm tr}}\sum_{i\in\mathcal D_{\rm tr}}\ell_{\log}(y_i\eta_i^{(2)})+\kappa(\|b\|_1+w_2\|\gamma\|_1).
+\label{eq:slide-056-2}
+\end{equation}
+\begin{equation}
+\Pr(y_h=1\mid r_{h,S},v_{h,C})=\operatorname{logit}^{-1}(b_0+r_{h,S}^\top b+v_{h,C}^\top\gamma).
+\label{eq:slide-056-3}
+\end{equation}
+
+% slide-057 — Smooth optimization for sparse regularization
+\subsection*{Smooth optimization for sparse regularization}
+\begin{equation}
+\|\beta\|_1=\min_{u\odot v=\beta}\frac12(\|u\|_2^2+\|v\|_2^2).
+\label{eq:slide-057-1}
+\end{equation}
+\begin{equation}
+\min_{u,v}\mathcal L(u\odot v)+\frac\lambda2(\|u\|_2^2+\|v\|_2^2).
+\label{eq:slide-057-2}
+\end{equation}
+\begin{equation}
+C\beta=0\quad\Longrightarrow\quad C(u\odot v)=0.
+\label{eq:slide-057-3}
+\end{equation}
+
+\section*{Appendix : cosmoDA}
+% slide-058 — cosmoDA: density and covariate effects
+\subsection*{cosmoDA: density and covariate effects}
+\begin{equation}
+\Delta^{p-1}=\{x\ge0:\mathbf1^\top x=1\},\quad\eta(v)=\eta_0+v\eta_1.
+\label{eq:slide-058-1}
+\end{equation}
+\begin{equation}
+p_\theta(x\mid v)=\frac1{Z(\theta,v)}\exp\!\left\{-\frac1{2a}(x^a)^\top Kx^a+\frac1b\eta(v)^\top x^b\right\}.
+\label{eq:slide-058-2}
+\end{equation}
+\begin{equation}
+K=K^\top,\quad K\mathbf1=0,\quad a,b>0,\quad\theta=(\operatorname{vec}K,\eta_0,\eta_1).
+\label{eq:slide-058-3}
+\end{equation}
+
+% slide-059 — cosmoDA: generalized score matching
+\subsection*{cosmoDA: generalized score matching}
+\begin{equation}
+x_p=1-\sum_{j<p}x_j,\qquad h_j(x)=\min\{x_j,x_p\}^2.
+\label{eq:slide-059-1}
+\end{equation}
+\begin{equation}
+s_j(x,v;\theta)=\partial_j\log p_\theta(x\mid v)=\partial_j\log q_\theta(x,v).
+\label{eq:slide-059-2}
+\end{equation}
+\begin{equation}
+\widehat L_{\rm SM}(\theta)=\frac1n\sum_i\sum_{j<p}\left[\frac12h_j(x_i)s_j(x_i,v_i;\theta)^2+\partial_j(h_js_j)(x_i,v_i;\theta)\right].
+\label{eq:slide-059-3}
+\end{equation}
+
+% slide-060 — cosmoDA: sparse score matching
+\subsection*{cosmoDA: sparse score matching}
+\begin{equation}
+\widehat L_{\rm SM}(\theta)=\tfrac12\theta^\top\Gamma\theta-g^\top\theta+\mathrm{const}.
+\label{eq:slide-060-1}
+\end{equation}
+\begin{equation}
+\Gamma=\begin{bmatrix}\Gamma_{KK}&\Gamma_{K0}&\Gamma_{K1}\\\Gamma_{K0}^\top&\Gamma_{00}&\Gamma_{01}\\\Gamma_{K1}^\top&\Gamma_{01}^\top&\Gamma_{11}\end{bmatrix},\qquad g=\begin{bmatrix}g_K\\g_0\\g_1\end{bmatrix}.
+\label{eq:slide-060-2}
+\end{equation}
+\begin{equation}
+\widehat\theta\in\arg\min_\theta\left\{\tfrac12\theta^\top\Gamma_\delta\theta-g^\top\theta+\lambda\|\operatorname{vec}(K_{\rm off})\|_1\right\}.
+\label{eq:slide-060-3}
+\end{equation}
+
+% slide-061 — cosmoDA: differential-abundance testing
+\subsection*{cosmoDA: differential-abundance testing}
+\begin{equation}
+H_{0j}:\eta_{1j}=0,\qquad H_{1j}:\eta_{1j}\ne0.
+\label{eq:slide-061-1}
+\end{equation}
+\begin{equation}
+T_j=\frac{\widehat\eta_{1j}}{\widehat{\mathrm{SE}}(\widehat\eta_{1j})},\qquad p_j=2F_{t_{n-3}}(-|T_j|).
+\label{eq:slide-061-2}
+\end{equation}
+

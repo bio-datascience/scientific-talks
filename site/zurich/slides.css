@@ -1,0 +1,28 @@
+/* Match the native Keynote Helvetica faces by their PostScript names. */
+@font-face{font-family:ZurichHelvetica;src:local('Helvetica-Light'),local('Helvetica Light');font-weight:300;font-style:normal}
+@font-face{font-family:ZurichHelvetica;src:local('Helvetica-LightOblique'),local('Helvetica Light Oblique');font-weight:300;font-style:italic}
+@font-face{font-family:ZurichHelvetica;src:local('Helvetica'),local('Helvetica Regular');font-weight:400;font-style:normal}
+@font-face{font-family:ZurichHelvetica;src:local('Helvetica-Bold'),local('Helvetica Bold');font-weight:700;font-style:normal}
+#slide text{font-synthesis:none}
+*{box-sizing:border-box}
+html,body{margin:0;width:100%;height:100%;background:#151515;font-family:Helvetica,Arial,sans-serif}
+#presentation{height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#slide{display:block;width:min(100vw,133.333333vh);height:min(75vw,100vh);background:white;user-select:text}
+svg text{white-space:pre}
+svg a{cursor:pointer}
+nav{position:fixed;bottom:5px;left:50%;transform:translateX(-50%);display:flex;gap:8px;align-items:center;padding:5px 10px;background:#222e;color:white;opacity:0;transition:opacity .15s;white-space:nowrap;font-size:14px}
+body:hover nav,nav:focus-within{opacity:1}
+button,nav a{font:inherit;border:0;padding:5px 8px;background:transparent;color:inherit;cursor:pointer;text-decoration:none}
+button:focus-visible,nav a:focus-visible{outline:2px solid #fff}
+button:disabled{opacity:.3;cursor:default}
+dialog{max-width:90vw;max-height:85vh;width:700px;border:0;padding:24px;color:#333;background:white}
+dialog::backdrop{background:#0009}
+dialog button{color:#333;float:right}
+dialog ol{padding-left:36px}dialog li{padding:5px}dialog a{color:#155a24;text-decoration:none}
+#loading{position:fixed;top:45%;width:100%;text-align:center;color:#ddd}
+@media(pointer:coarse){nav{opacity:1;font-size:12px;gap:2px}}
+@media print{body{background:white}nav,dialog,#loading{display:none}}
+
+#review-status{position:fixed;top:3px;left:8px;right:8px;z-index:10;background:#fff2ccee;color:#333;border:1px solid #c5a45e;padding:5px 8px;font:12px/1.3 Helvetica,Arial,sans-serif;pointer-events:none}#review-status[data-status="remove candidate"],#review-status[data-status="outside agreed scope"]{background:#ffe5e5ee;border-color:#ad6666}.hide-review #review-status{display:none}@media print{#review-status{display:none}}
+
+#review-toggle{display:none}
