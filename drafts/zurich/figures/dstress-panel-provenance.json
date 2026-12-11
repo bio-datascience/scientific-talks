@@ -1,0 +1,122 @@
+[
+  {
+    "file": "dstress-workflow-1.png",
+    "source": "papers/manuscript.pdf",
+    "page": 4,
+    "bbox_points": [
+      85,
+      202,
+      200,
+      370
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-workflow-2.png",
+    "source": "papers/manuscript.pdf",
+    "page": 4,
+    "bbox_points": [
+      201,
+      202,
+      317,
+      370
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-workflow-3.png",
+    "source": "papers/manuscript.pdf",
+    "page": 4,
+    "bbox_points": [
+      317,
+      202,
+      432,
+      370
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-workflow-4.png",
+    "source": "papers/manuscript.pdf",
+    "page": 4,
+    "bbox_points": [
+      433,
+      202,
+      548,
+      370
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-binsfeld-legend.png",
+    "source": "papers/manuscript.pdf",
+    "page": 9,
+    "bbox_points": [
+      511,
+      388,
+      540,
+      432
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-binsfeld-panel-a.png",
+    "source": "papers/manuscript.pdf",
+    "page": 9,
+    "bbox_points": [
+      70,
+      310,
+      511,
+      407
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-mean-variance.png",
+    "source": "papers/manuscript.pdf",
+    "page": 9,
+    "bbox_points": [
+      70,
+      525,
+      535,
+      630
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-pfibox-effects.png",
+    "source": "papers/manuscript.pdf",
+    "page": 14,
+    "bbox_points": [
+      91,
+      73,
+      320,
+      278
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-pfibox-trajectories.png",
+    "source": "papers/manuscript.pdf",
+    "page": 14,
+    "bbox_points": [
+      320,
+      73,
+      518,
+      278
+    ],
+    "scale": 5
+  },
+  {
+    "file": "dstress-pfibox-inference.png",
+    "source": "papers/manuscript.pdf",
+    "page": 14,
+    "bbox_points": [
+      91,
+      283,
+      518,
+      421
+    ],
+    "scale": 5
+  }
+]

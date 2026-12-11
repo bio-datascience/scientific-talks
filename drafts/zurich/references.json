@@ -1,0 +1,267 @@
+[
+  {
+    "authors": "Aitchison, J. & Bacon-Shone, J. (1984).",
+    "title": "Log contrast models for experiments with mixtures.",
+    "venue": "Biometrika 71(2), 323–330.",
+    "url": "https://doi.org/10.1093/biomet/71.2.323"
+  },
+  {
+    "authors": "Simpson, L., Combettes, P. L. & Müller, C. L. (2021).",
+    "title": "c-lasso — a Python package for constrained sparse and robust regression and classification.",
+    "venue": "JOSS 6(57), 2844.",
+    "url": "https://doi.org/10.21105/joss.02844"
+  },
+  {
+    "authors": "Combettes, P. L. & Müller, C. L. (2020).",
+    "title": "Perspective maximum likelihood-type estimation via proximal decomposition.",
+    "venue": "Electronic Journal of Statistics 14(1), 207–238.",
+    "url": "https://doi.org/10.1214/19-EJS1662"
+  },
+  {
+    "authors": "Bien, J., Yan, X., Simpson, L. & Müller, C. L. (2021).",
+    "title": "Tree-aggregated predictive modeling of microbiome data.",
+    "venue": "Scientific Reports.",
+    "url": "https://doi.org/10.1038/s41598-021-93645-3"
+  },
+  {
+    "authors": "Kolb, C., Müller, C. L., Bischl, B. & Rügamer, D. (2026).",
+    "title": "Smoothing the Edges: Smooth Optimization for Sparse Regularization using Hadamard Overparametrization.",
+    "venue": "Machine Learning.",
+    "url": "https://doi.org/10.1007/s10994-026-06997-0"
+  },
+  {
+    "authors": "Feldl, M. et al. (2025).",
+    "title": "Statistical end-to-end analysis of large-scale microbial growth data with DGrowthR.",
+    "venue": "bioRxiv preprint.",
+    "url": "https://doi.org/10.1101/2025.03.25.645164"
+  },
+  {
+    "authors": "Vlasovets, O., Schaipp, F., Simpson, L., Bolyen, E., Caporaso, J. G. & Müller, C. L. (2026).",
+    "title": "Sparse regression, classification, and microbial network estimation in QIIME 2 with q2-classo and q2-gglasso.",
+    "venue": "Current manuscript; publication status and identifier to verify.",
+    "url": "",
+    "source": "/Users/cmueller/Documents/ChatGPT/Atacama-q2-gglasso-q2-classo-tutorial/outputs/_Application_Note__High_dimensional_regression_and_network_inference_in_QIIME_2_with_q2_classo_and_q2_gglasso/02_manuscript_latest/main.tex"
+  },
+  {
+    "authors": "Ostner, J., Kirk, T., Olayo-Alarcon, R., Thöming, J. G., Rosenthal, A. Z., Häussler, S. & Müller, C. L. (2024).",
+    "title": "BacSC: A general workflow for bacterial single-cell RNA sequencing data analysis.",
+    "venue": "bioRxiv preprint.",
+    "url": "https://doi.org/10.1101/2024.06.22.600071"
+  },
+  {
+    "authors": "Adamov, A., Müller, C. L. & Bokulich, N. A. (2026).",
+    "title": "Target-driven optimization of feature representation and model selection for microbiome sequencing data with ritme.",
+    "venue": "Patterns.",
+    "url": "https://doi.org/10.1016/j.patter.2026.101731"
+  },
+  {
+    "authors": "Tran, M. V. & Müller, C. L. (2026).",
+    "title": "Multi-stage classification and inference for compositional sequencing data.",
+    "venue": "Manuscript in preparation; user-supplied PDF.",
+    "url": ""
+  },
+  {
+    "authors": "Schwarzmeier, L. & Müller, C. L. (2026).",
+    "title": "A Generative Latent Neural Spatial Point Process Model for Host–Microbe Spatial Transcriptomics Data.",
+    "venue": "NeurIPS 2026 Workshop on Machine Learning for Spatially Resolved High-dimensional Biology.",
+    "url": "../../papers/A Generative Latent Neural Spatial Point Process Model for Host–Microbe Spatial Transcriptomics Data_ml4spatialbio2026.pdf"
+  },
+  {
+    "authors": "Müller, C. L., Alarcon, R. O., Amstalden, M. K., Zannoni, A., Sharma, C. M. & Brochado, A. R.",
+    "title": "DStressR enables statistical analysis and inference of large-scale arrayed chemical genomics screens.",
+    "venue": "Current manuscript.",
+    "url": ""
+  },
+  {
+    "authors": "Maier, L. et al. (2018).",
+    "title": "Extensive impact of non-antibiotic drugs on human gut bacteria.",
+    "venue": "Nature 555, 623–628.",
+    "url": "https://doi.org/10.1038/nature25979"
+  },
+  {
+    "authors": "Olayo-Alarcon, R. et al. (2025).",
+    "title": "Pre-trained molecular representations enable antimicrobial discovery.",
+    "venue": "Nature Communications.",
+    "url": "https://doi.org/10.1038/s41467-025-58804-4"
+  },
+  {
+    "authors": "Ostner, J., Li, H. & Müller, C. L. (2026).",
+    "title": "Score Matching for Differential Abundance Testing of Compositional High-Throughput Sequencing Data.",
+    "venue": "Statistics in Medicine 45:e70534.",
+    "url": "https://doi.org/10.1002/sim.70534"
+  },
+  {
+    "authors": "Kurtz, Z. D., Müller, C. L., Miraldi, E. R., Littman, D. R., Blaser, M. J. & Bonneau, R. A. (2015).",
+    "title": "Sparse and compositionally robust inference of microbial ecological networks.",
+    "venue": "PLoS Computational Biology 11(5), e1004226.",
+    "url": "https://doi.org/10.1371/journal.pcbi.1004226"
+  },
+  {
+    "authors": "Yoon, G., Gaynanova, I. & Müller, C. L. (2019).",
+    "title": "Microbial networks in SPRING: Semi-parametric rank-based correlation and partial correlation estimation for quantitative microbiome data.",
+    "venue": "Frontiers in Genetics 10, 516.",
+    "url": "https://doi.org/10.3389/fgene.2019.00516"
+  },
+  {
+    "authors": "Peschel, S., Müller, C. L., von Mutius, E., Boulesteix, A.-L. & Depner, M. (2021).",
+    "title": "NetCoMi: network construction and comparison for microbiome data in R.",
+    "venue": "Briefings in Bioinformatics 22(4), bbaa290.",
+    "url": "https://doi.org/10.1093/bib/bbaa290"
+  },
+  {
+    "authors": "Fei, T. et al. (2024).",
+    "title": "Scalable log-ratio lasso regression for enhanced microbial feature selection with FLORAL.",
+    "venue": "Cell Reports Methods 4(11), 100899.",
+    "url": "https://doi.org/10.1016/j.crmeth.2024.100899"
+  },
+  {
+    "authors": "Altenbuchinger, M. et al. (2017).",
+    "title": "Reference point insensitive molecular data analysis.",
+    "venue": "Bioinformatics 33(2), 219–226.",
+    "url": "https://doi.org/10.1093/bioinformatics/btw598"
+  },
+  {
+    "authors": "Gordon-Rodriguez, E., Quinn, T. P. & Cunningham, J. P. (2022).",
+    "title": "Learning sparse log-ratios for high-throughput sequencing data.",
+    "venue": "Bioinformatics 38(1), 157–163.",
+    "url": "https://doi.org/10.1093/bioinformatics/btab645"
+  },
+  {
+    "authors": "Rivera-Pinto, J. et al. (2018).",
+    "title": "Balances: a new perspective for microbiome analysis.",
+    "venue": "mSystems 3(4), e00053-18.",
+    "url": "https://doi.org/10.1128/mSystems.00053-18"
+  },
+  {
+    "authors": "Calle, M. L., Pujolassos, M. & Susin, A. (2023).",
+    "title": "coda4microbiome: compositional data analysis for microbiome cross-sectional and longitudinal studies.",
+    "venue": "BMC Bioinformatics 24, 82.",
+    "url": "https://doi.org/10.1186/s12859-023-05205-3"
+  },
+  {
+    "authors": "Baum, S., Meshulam, I., Algavi, Y. M., Peleg, O. & Borenstein, E. (2026).",
+    "title": "TAGINE: fast taxonomy-based feature engineering for microbiome analysis.",
+    "venue": "Bioinformatics Advances 6(1), vbag056.",
+    "url": "https://doi.org/10.1093/bioadv/vbag056"
+  },
+  {
+    "authors": "Oliver, A., Kay, M. & Lemay, D. G. (2023).",
+    "title": "TaxaHFE: a machine learning approach to collapse microbiome datasets using taxonomic structure.",
+    "venue": "Bioinformatics Advances 3(1), vbad165.",
+    "url": "https://doi.org/10.1093/bioadv/vbad165"
+  },
+  {
+    "authors": "Scealy, J. L. & Wood, A. T. A. (2023).",
+    "title": "Score Matching for Compositional Distributions.",
+    "venue": "Journal of the American Statistical Association 118(543), 1811–1823.",
+    "url": "https://doi.org/10.1080/01621459.2021.2016422"
+  },
+  {
+    "authors": "Scealy, J. L., Hingee, K. L., Kent, J. T. & Wood, A. T. A. (2024).",
+    "title": "Robust score matching for compositional data.",
+    "venue": "Statistics and Computing 34, 93.",
+    "url": "https://doi.org/10.1007/s11222-024-10412-w"
+  },
+  {
+    "authors": "Yu, S., Drton, M. & Shojaie, A. (2019).",
+    "title": "Generalized Score Matching for Non-Negative Data.",
+    "venue": "Journal of Machine Learning Research 20(76), 1–70.",
+    "url": "https://www.jmlr.org/papers/v20/18-278.html"
+  },
+  {
+    "authors": "Yu, S., Drton, M. & Shojaie, A. (2022).",
+    "title": "Generalized score matching for general domains.",
+    "venue": "Information and Inference 11(2), 739–780.",
+    "url": "https://doi.org/10.1093/imaiai/iaaa041"
+  },
+  {
+    "authors": "Yu, S., Drton, M. & Shojaie, A. (2024).",
+    "title": "Interaction Models and Generalized Score Matching for Compositional Data.",
+    "venue": "Proceedings of Machine Learning Research 231, 20:1–20:25.",
+    "url": "https://proceedings.mlr.press/v231/yu24a.html"
+  },
+  {
+    "authors": "Yatsunenko, T. et al. (2012).",
+    "title": "Human gut microbiome viewed across age and geography.",
+    "venue": "Nature 486, 222–227.",
+    "url": "https://doi.org/10.1038/nature11053"
+  },
+  {
+    "authors": "Perez, R. K. et al. (2022).",
+    "title": "Single-cell RNA-seq reveals cell type-specific molecular and genetic associations to lupus.",
+    "venue": "Science 376, eabf1970.",
+    "url": "https://doi.org/10.1126/science.abf1970"
+  },
+  {
+    "authors": "Simon, L. M. et al. (2023).",
+    "title": "Microbial fingerprints reveal interaction between museum objects, curators, and visitors.",
+    "venue": "iScience 26, 107578.",
+    "url": "https://doi.org/10.1016/j.isci.2023.107578"
+  },
+  {
+    "authors": "Feldl, M., Abbaszade, G., Schattenberg, F., Stückrath, K., Müller, S. & Müller, C. L. (2025).",
+    "title": "biscot: an Optimal Transport framework for multimodal bacterial single-cell data analysis.",
+    "venue": "bioRxiv preprint.",
+    "url": "https://doi.org/10.1101/2025.03.28.645895"
+  },
+  {
+    "authors": "Ostner, J. (2025).",
+    "title": "Statistical techniques for sparse compositional count data with applications to high-throughput single-cell RNA and amplicon sequencing.",
+    "venue": "Dissertation, LMU Munich.",
+    "url": "https://doi.org/10.5282/edoc.35296"
+  },
+  {
+    "authors": "Aitchison, J. & Shen, S. M. (1980).",
+    "title": "Logistic-normal distributions: Some properties and uses.",
+    "venue": "Biometrika 67, 261–272.",
+    "url": "https://doi.org/10.1093/biomet/67.2.261"
+  },
+  {
+    "authors": "Aitchison, J. (1985).",
+    "title": "A general class of distributions on the simplex.",
+    "venue": "Journal of the Royal Statistical Society, Series B 47, 136–146.",
+    "url": "https://doi.org/10.1111/j.2517-6161.1985.tb01341.x"
+  },
+  {
+    "authors": "Sturm, D., Bensalem, H. & Sbalzarini, I. F. (2026).",
+    "title": "Spatially Informed Autoencoders for Interpretable Visual Representation Learning.",
+    "venue": "ICLR 2026.",
+    "url": "https://openreview.net/forum?id=09YSBymX6O"
+  },
+  {
+    "authors": "Peschel, S., Boulesteix, A.-L., von Mutius, E. & Müller, C. L. (2026).",
+    "title": "permApprox: a general framework for accurate permutation p-value approximation.",
+    "venue": "arXiv:2602.22975.",
+    "url": "https://arxiv.org/abs/2602.22975"
+  },
+  {
+    "authors": "Amstalden, M. K. et al. (2026).",
+    "title": "Human-targeted drugs extensively reshape regulatory networks controlling virulence and antibiotic resistance in Salmonella Typhimurium.",
+    "venue": "bioRxiv preprint.",
+    "url": "https://doi.org/10.64898/2026.09.30.755304"
+  },
+  {
+    "authors": "Zannoni, A. et al. (2026).",
+    "title": "Human-targeted drugs impact antibiotic sensitivity and growth of Campylobacter jejuni.",
+    "venue": "bioRxiv preprint.",
+    "url": "https://doi.org/10.64898/2026.10.05.755907"
+  },
+  {
+    "authors": "Lin, W., Shi, P., Feng, R. & Li, H. (2014).",
+    "title": "Variable selection in regression with compositional covariates.",
+    "venue": "Biometrika 101(4), 785–797.",
+    "url": "https://doi.org/10.1093/biomet/asu031"
+  },
+  {
+    "authors": "Wasserman, L. & Roeder, K. (2009).",
+    "title": "High-dimensional variable selection.",
+    "venue": "The Annals of Statistics 37(5A), 2178–2201.",
+    "url": "https://doi.org/10.1214/08-AOS646"
+  },
+  {
+    "authors": "Neufeld, A., Gao, L. L., Popp, J., Battle, A. & Witten, D. (2024).",
+    "title": "Inference after latent variable estimation for single-cell RNA sequencing data.",
+    "venue": "Biostatistics 25(1), 270–287.",
+    "url": "https://doi.org/10.1093/biostatistics/kxac047"
+  }
+]

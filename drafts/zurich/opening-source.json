@@ -1,0 +1,3388 @@
+{
+  "width": 720,
+  "height": 540,
+  "slides": [
+    {
+      "id": "slide-002",
+      "sourceId": "339C89C1-FFB1-494D-B678-89D3E4840928",
+      "title": "What’s common here?",
+      "textures": {
+        "21873D8554EF38E6E7ED2956D8965649": {
+          "width": 113,
+          "height": 17,
+          "artwork": null,
+          "text": [
+            {
+              "text": "April 21, 2026:Wü",
+              "x": 1.2881,
+              "y": 12.2801,
+              "width": 111.076,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 3
+        },
+        "3183841E80F651345A4D3A5474674369": {
+          "width": 48,
+          "height": 27,
+          "artwork": {
+            "src": "assets/fbc464c76323d2fe319b.webp",
+            "x": 3.5,
+            "y": 3.5,
+            "width": 41.0,
+            "height": 20.0
+          },
+          "text": [],
+          "sourcePage": 7
+        },
+        "1465607A2E5F4933DE51E31CAD8E7AE4": {
+          "width": 195,
+          "height": 17,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Life science seminar Würzburg",
+              "x": 0.0,
+              "y": 12.2801,
+              "width": 194.306,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 4
+        },
+        "72A295600F531DD604CE47334EF8AB76": {
+          "width": 235,
+          "height": 204,
+          "artwork": {
+            "src": "assets/becc6af5ad7c681be27c.webp",
+            "x": 14.5,
+            "y": 31.0,
+            "width": 206.0,
+            "height": 154.5
+          },
+          "text": [
+            {
+              "text": "https://archaeologymag.com/2024/01/construction-timeline-of-babylons-ishtar-gate/",
+              "x": 5.4026,
+              "y": 197.0278,
+              "width": 223.308,
+              "size": 6.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0,
+              "href": "https://archaeologymag.com/2024/01/construction-timeline-of-babylons-ishtar-gate/"
+            },
+            {
+              "text": "Ishtar Gate (replica)",
+              "x": 45.6246,
+              "y": 21.1019,
+              "width": 142.864,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 12
+        },
+        "6B412B9D8FF3DDDF7689500F37766F8D": {
+          "width": 722,
+          "height": 22,
+          "artwork": {
+            "src": "assets/f5cbe3d2f27d8ee4d16a.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 720.0,
+            "height": 20.0
+          },
+          "text": [],
+          "sourcePage": 2
+        },
+        "AE2C0D58017D8192F4C63761EB8A14EF": {
+          "width": 346,
+          "height": 211,
+          "artwork": {
+            "src": "assets/40e1c9e0b05b8471ba32.webp",
+            "x": 64.5,
+            "y": 31.0,
+            "width": 217.0,
+            "height": 162.0
+          },
+          "text": [
+            {
+              "text": "https://www.princeton.edu/news/2020/09/18/princeton-scientists-explain-how-diverse-species-coexist-microbial-communities",
+              "x": 5.4364,
+              "y": 204.3244,
+              "width": 333.984,
+              "size": 6.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0,
+              "href": "https://www.princeton.edu/news/2020/09/18/princeton-scientists-explain-how-diverse-species-coexist-microbial-communities"
+            },
+            {
+              "text": "Mouse gut",
+              "x": 134.6364,
+              "y": 21.2559,
+              "width": 75.584,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 13
+        },
+        "1CC7254792E45A4533CBEF6DE58AC872": {
+          "width": 60,
+          "height": 20,
+          "artwork": {
+            "src": "assets/144751c965f08ef2b175.webp",
+            "x": 1.0,
+            "y": 1.5,
+            "width": 57.5,
+            "height": 17.0
+          },
+          "text": [],
+          "sourcePage": 6
+        },
+        "70E5B9767A87C6085A250A00B955FDA3": {
+          "width": 9,
+          "height": 12,
+          "artwork": null,
+          "text": [
+            {
+              "text": "2",
+              "x": 1.6917,
+              "y": 9.97,
+              "width": 6.116,
+              "size": 11.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 10
+        },
+        "8AF3C1D2D9104ACAE4C207BF0CC8F51C": {
+          "width": 575,
+          "height": 14,
+          "artwork": {
+            "src": "assets/e67b80c05f9237d56a65.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 573.0,
+            "height": 11.0
+          },
+          "text": [],
+          "sourcePage": 5
+        },
+        "12EF0C322DE9AB43A714DBC594842A61": {
+          "width": 184,
+          "height": 215,
+          "artwork": {
+            "src": "assets/95fef00ad2b5d0ba6b0e.webp",
+            "x": 1.5,
+            "y": 22.0,
+            "width": 181.5,
+            "height": 178.5
+          },
+          "text": [
+            {
+              "text": "https://pubs.acs.org/doi/10.1021/acs.langmuir.3c03163",
+              "x": 9.9656,
+              "y": 207.772,
+              "width": 148.182,
+              "size": 6.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0,
+              "href": "https://pubs.acs.org/doi/10.1021/acs.langmuir.3c03163"
+            },
+            {
+              "text": "B. subtilis biofilm",
+              "x": 31.2167,
+              "y": 20.6575,
+              "width": 120.896,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 14
+        },
+        "6ABFB400268DE2064990FC7B3BA90526": {
+          "width": 716,
+          "height": 243,
+          "artwork": {
+            "src": "assets/8caf9331392d731d0a02.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 714.0,
+            "height": 241.0
+          },
+          "text": [
+            {
+              "text": "Most of the biomass in these pictures comes from bacteria. ",
+              "x": 14.566,
+              "y": 116.6812,
+              "width": 694.096,
+              "size": 26.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 15
+        },
+        "29A10FE36EC09404B7486AFE3F703A39": {
+          "width": 259,
+          "height": 24,
+          "artwork": null,
+          "text": [
+            {
+              "text": "What’s common here?",
+              "x": 1.5,
+              "y": 21.0803,
+              "width": 256.256,
+              "size": 26.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 9
+        },
+        "3B2C408166EE04159CB4CAA288E8CAC1": {
+          "width": 378,
+          "height": 187,
+          "artwork": {
+            "src": "assets/f7295ee87fcd697c112c.webp",
+            "x": 1.5,
+            "y": 29.5,
+            "width": 375.5,
+            "height": 141.0
+          },
+          "text": [
+            {
+              "text": "https://mosj.no/en/indikator/climate/ocean/the-transport-of-freshwater-through-the-fram-strait/",
+              "x": 64.7809,
+              "y": 180.1683,
+              "width": 247.974,
+              "size": 6.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0,
+              "href": "https://mosj.no/en/indikator/climate/ocean/the-transport-of-freshwater-through-the-fram-strait/"
+            },
+            {
+              "text": "Fram Strait (North Atlantic)",
+              "x": 111.5965,
+              "y": 20.5838,
+              "width": 189.664,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 11
+        },
+        "5B3C228486077A1DD322F13D0080292C": {
+          "width": 52,
+          "height": 19,
+          "artwork": {
+            "src": "assets/b3529c83e23ae1da36b4.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 49.5,
+            "height": 17.0
+          },
+          "text": [],
+          "sourcePage": 8
+        },
+        "5A2347086D6ADF426500F6AAF3E8D16D": {
+          "width": 720,
+          "height": 540,
+          "artwork": {
+            "src": "assets/ccf202175476209f04e0.webp",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 720.0,
+            "height": 540.0
+          },
+          "text": [],
+          "sourcePage": 1
+        }
+      },
+      "states": [
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "29A10FE36EC09404B7486AFE3F703A39",
+              "x": 12.0,
+              "y": 30.0,
+              "width": 259,
+              "height": 24,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "70E5B9767A87C6085A250A00B955FDA3",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3B2C408166EE04159CB4CAA288E8CAC1",
+              "x": 328.0,
+              "y": 101.0,
+              "width": 378,
+              "height": 187,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "72A295600F531DD604CE47334EF8AB76",
+              "x": 34.0,
+              "y": 91.0,
+              "width": 235,
+              "height": 204,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "AE2C0D58017D8192F4C63761EB8A14EF",
+              "x": 362.0,
+              "y": 303.0,
+              "width": 346,
+              "height": 211,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "12EF0C322DE9AB43A714DBC594842A61",
+              "x": 67.0,
+              "y": 304.0,
+              "width": 184,
+              "height": 215,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "6ABFB400268DE2064990FC7B3BA90526",
+              "x": 2.0,
+              "y": 161.0,
+              "width": 716,
+              "height": 243,
+              "visible": false,
+              "opacity": 0.947591
+            }
+          ],
+          "duration": 0
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "29A10FE36EC09404B7486AFE3F703A39",
+              "x": 12.0,
+              "y": 30.0,
+              "width": 259,
+              "height": 24,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "70E5B9767A87C6085A250A00B955FDA3",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3B2C408166EE04159CB4CAA288E8CAC1",
+              "x": 328.0,
+              "y": 101.0,
+              "width": 378,
+              "height": 187,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "72A295600F531DD604CE47334EF8AB76",
+              "x": 34.0,
+              "y": 91.0,
+              "width": 235,
+              "height": 204,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "AE2C0D58017D8192F4C63761EB8A14EF",
+              "x": 362.0,
+              "y": 303.0,
+              "width": 346,
+              "height": 211,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "12EF0C322DE9AB43A714DBC594842A61",
+              "x": 67.0,
+              "y": 304.0,
+              "width": 184,
+              "height": 215,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "6ABFB400268DE2064990FC7B3BA90526",
+              "x": 2.0,
+              "y": 161.0,
+              "width": 716,
+              "height": 243,
+              "visible": false,
+              "opacity": 0.947591
+            }
+          ],
+          "duration": 0.01
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "29A10FE36EC09404B7486AFE3F703A39",
+              "x": 12.0,
+              "y": 30.0,
+              "width": 259,
+              "height": 24,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "70E5B9767A87C6085A250A00B955FDA3",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3B2C408166EE04159CB4CAA288E8CAC1",
+              "x": 328.0,
+              "y": 101.0,
+              "width": 378,
+              "height": 187,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "72A295600F531DD604CE47334EF8AB76",
+              "x": 34.0,
+              "y": 91.0,
+              "width": 235,
+              "height": 204,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "AE2C0D58017D8192F4C63761EB8A14EF",
+              "x": 362.0,
+              "y": 303.0,
+              "width": 346,
+              "height": 211,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "12EF0C322DE9AB43A714DBC594842A61",
+              "x": 67.0,
+              "y": 304.0,
+              "width": 184,
+              "height": 215,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "6ABFB400268DE2064990FC7B3BA90526",
+              "x": 2.0,
+              "y": 161.0,
+              "width": 716,
+              "height": 243,
+              "visible": false,
+              "opacity": 0.947591
+            }
+          ],
+          "duration": 0.01
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "29A10FE36EC09404B7486AFE3F703A39",
+              "x": 12.0,
+              "y": 30.0,
+              "width": 259,
+              "height": 24,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "70E5B9767A87C6085A250A00B955FDA3",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3B2C408166EE04159CB4CAA288E8CAC1",
+              "x": 328.0,
+              "y": 101.0,
+              "width": 378,
+              "height": 187,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "72A295600F531DD604CE47334EF8AB76",
+              "x": 34.0,
+              "y": 91.0,
+              "width": 235,
+              "height": 204,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "AE2C0D58017D8192F4C63761EB8A14EF",
+              "x": 362.0,
+              "y": 303.0,
+              "width": 346,
+              "height": 211,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "12EF0C322DE9AB43A714DBC594842A61",
+              "x": 67.0,
+              "y": 304.0,
+              "width": 184,
+              "height": 215,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "6ABFB400268DE2064990FC7B3BA90526",
+              "x": 2.0,
+              "y": 161.0,
+              "width": 716,
+              "height": 243,
+              "visible": false,
+              "opacity": 0.947591
+            }
+          ],
+          "duration": 0.01
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "29A10FE36EC09404B7486AFE3F703A39",
+              "x": 12.0,
+              "y": 30.0,
+              "width": 259,
+              "height": 24,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "70E5B9767A87C6085A250A00B955FDA3",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3B2C408166EE04159CB4CAA288E8CAC1",
+              "x": 328.0,
+              "y": 101.0,
+              "width": 378,
+              "height": 187,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "72A295600F531DD604CE47334EF8AB76",
+              "x": 34.0,
+              "y": 91.0,
+              "width": 235,
+              "height": 204,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "AE2C0D58017D8192F4C63761EB8A14EF",
+              "x": 362.0,
+              "y": 303.0,
+              "width": 346,
+              "height": 211,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "12EF0C322DE9AB43A714DBC594842A61",
+              "x": 67.0,
+              "y": 304.0,
+              "width": 184,
+              "height": 215,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6ABFB400268DE2064990FC7B3BA90526",
+              "x": 2.0,
+              "y": 161.0,
+              "width": 716,
+              "height": 243,
+              "visible": false,
+              "opacity": 0.947591
+            }
+          ],
+          "duration": 0.01
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "29A10FE36EC09404B7486AFE3F703A39",
+              "x": 12.0,
+              "y": 30.0,
+              "width": 259,
+              "height": 24,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "70E5B9767A87C6085A250A00B955FDA3",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3B2C408166EE04159CB4CAA288E8CAC1",
+              "x": 328.0,
+              "y": 101.0,
+              "width": 378,
+              "height": 187,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "72A295600F531DD604CE47334EF8AB76",
+              "x": 34.0,
+              "y": 91.0,
+              "width": 235,
+              "height": 204,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "AE2C0D58017D8192F4C63761EB8A14EF",
+              "x": 362.0,
+              "y": 303.0,
+              "width": 346,
+              "height": 211,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "12EF0C322DE9AB43A714DBC594842A61",
+              "x": 67.0,
+              "y": 304.0,
+              "width": 184,
+              "height": 215,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6ABFB400268DE2064990FC7B3BA90526",
+              "x": 2.0,
+              "y": 161.0,
+              "width": 716,
+              "height": 243,
+              "visible": true,
+              "opacity": 0.947591
+            }
+          ],
+          "duration": 0.01
+        }
+      ]
+    },
+    {
+      "id": "slide-004",
+      "sourceId": "10042644-4031-492E-B214-0EC62CA6D661",
+      "title": "Microbial data analysis across scales ",
+      "textures": {
+        "3183841E80F651345A4D3A5474674369": {
+          "width": 48,
+          "height": 27,
+          "artwork": {
+            "src": "assets/fbc464c76323d2fe319b.webp",
+            "x": 3.5,
+            "y": 3.5,
+            "width": 41.0,
+            "height": 20.0
+          },
+          "text": [],
+          "sourcePage": 7
+        },
+        "4D1D0C48DDF1F9B017D09F041265B666": {
+          "width": 747,
+          "height": 323,
+          "artwork": {
+            "src": "assets/3c3040e544e7de917504.webp",
+            "x": 24.5,
+            "y": 6.5,
+            "width": 709.0,
+            "height": 315.0
+          },
+          "text": [],
+          "sourcePage": 11
+        },
+        "1CC7254792E45A4533CBEF6DE58AC872": {
+          "width": 60,
+          "height": 20,
+          "artwork": {
+            "src": "assets/144751c965f08ef2b175.webp",
+            "x": 1.0,
+            "y": 1.5,
+            "width": 57.5,
+            "height": 17.0
+          },
+          "text": [],
+          "sourcePage": 6
+        },
+        "07B2DFF8E0FD3053B584A5FCA3B328BC": {
+          "width": 120,
+          "height": 19,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Single-cell scale",
+              "x": 1.4491,
+              "y": 13.7722,
+              "width": 117.36,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 13
+        },
+        "6F6D1C51D8A1A624A664538A17DBBFDD": {
+          "width": 180,
+          "height": 430,
+          "artwork": {
+            "src": "assets/dd3375de3d13a3f80f7e.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 177.5,
+            "height": 427.5
+          },
+          "text": [],
+          "sourcePage": 17
+        },
+        "F906C51B2A0399D6D8DBC009FD914261": {
+          "width": 712,
+          "height": 31,
+          "artwork": {
+            "src": "assets/42a2c47cbb08cd735bbd.webp",
+            "x": 2.5,
+            "y": 2.0,
+            "width": 708.0,
+            "height": 27.5
+          },
+          "text": [],
+          "sourcePage": 12
+        },
+        "6B412B9D8FF3DDDF7689500F37766F8D": {
+          "width": 722,
+          "height": 22,
+          "artwork": {
+            "src": "assets/f5cbe3d2f27d8ee4d16a.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 720.0,
+            "height": 20.0
+          },
+          "text": [],
+          "sourcePage": 2
+        },
+        "4889ADC2FCF3C015A60BFD094C62532B": {
+          "width": 135,
+          "height": 16,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Multi-cellular scale",
+              "x": 0.3606,
+              "y": 13.7722,
+              "width": 133.36,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 14
+        },
+        "7C6FD9A476148EC8F2C1ED7A1C79C038": {
+          "width": 435,
+          "height": 28,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Microbial data analysis across scales ",
+              "x": -0.5,
+              "y": 20.0803,
+              "width": 441.194,
+              "size": 26.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 9
+        },
+        "B78C3206DF24F5E2CCC229E9A5F0FB93": {
+          "width": 112,
+          "height": 19,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Planetary scale",
+              "x": 0.3235,
+              "y": 13.9368,
+              "width": 109.664,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 16
+        },
+        "5B3C228486077A1DD322F13D0080292C": {
+          "width": 52,
+          "height": 19,
+          "artwork": {
+            "src": "assets/b3529c83e23ae1da36b4.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 49.5,
+            "height": 17.0
+          },
+          "text": [],
+          "sourcePage": 8
+        },
+        "5A2347086D6ADF426500F6AAF3E8D16D": {
+          "width": 720,
+          "height": 540,
+          "artwork": {
+            "src": "assets/ccf202175476209f04e0.webp",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 720.0,
+            "height": 540.0
+          },
+          "text": [],
+          "sourcePage": 1
+        },
+        "21873D8554EF38E6E7ED2956D8965649": {
+          "width": 113,
+          "height": 17,
+          "artwork": null,
+          "text": [
+            {
+              "text": "April 21, 2026:Wü",
+              "x": 1.2881,
+              "y": 12.2801,
+              "width": 111.076,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 3
+        },
+        "594578000D024466654F4BD5F73A21A7": {
+          "width": 9,
+          "height": 12,
+          "artwork": null,
+          "text": [
+            {
+              "text": "4",
+              "x": 1.6917,
+              "y": 9.97,
+              "width": 6.116,
+              "size": 11.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 10
+        },
+        "85CB507AD3E87EBAC1F6E2A4BD1D58B1": {
+          "width": 165,
+          "height": 430,
+          "artwork": {
+            "src": "assets/63a7cb252449d2833534.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 162.5,
+            "height": 427.5
+          },
+          "text": [],
+          "sourcePage": 18
+        },
+        "8D7605CEFE6C502F42DF9576C86AED08": {
+          "width": 214,
+          "height": 442,
+          "artwork": {
+            "src": "assets/1957ed3de6b1c2b1051a.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 211.0,
+            "height": 439.5
+          },
+          "text": [],
+          "sourcePage": 19
+        },
+        "F18E5ADE24981C90BEED7557A9404AE4": {
+          "width": 184,
+          "height": 446,
+          "artwork": {
+            "src": "assets/739db8115ba71e744367.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 182.0,
+            "height": 443.5
+          },
+          "text": [],
+          "sourcePage": 20
+        },
+        "1465607A2E5F4933DE51E31CAD8E7AE4": {
+          "width": 195,
+          "height": 17,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Life science seminar Würzburg",
+              "x": 0.0,
+              "y": 12.2801,
+              "width": 194.306,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 4
+        },
+        "8C1785B8D1983C4635CB5CDB26C70C7A": {
+          "width": 139,
+          "height": 34,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Community/cohort  ",
+              "x": 1.0261,
+              "y": 14.2101,
+              "width": 139.888,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            },
+            {
+              "text": "scale",
+              "x": 47.4021,
+              "y": 31.8801,
+              "width": 38.24,
+              "size": 16.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 15
+        },
+        "8AF3C1D2D9104ACAE4C207BF0CC8F51C": {
+          "width": 575,
+          "height": 14,
+          "artwork": {
+            "src": "assets/e67b80c05f9237d56a65.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 573.0,
+            "height": 11.0
+          },
+          "text": [],
+          "sourcePage": 5
+        }
+      },
+      "states": [
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "7C6FD9A476148EC8F2C1ED7A1C79C038",
+              "x": 14.0,
+              "y": 31.0,
+              "width": 435,
+              "height": 28,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "594578000D024466654F4BD5F73A21A7",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4D1D0C48DDF1F9B017D09F041265B666",
+              "x": -20.0,
+              "y": 69.0,
+              "width": 747,
+              "height": 323,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F906C51B2A0399D6D8DBC009FD914261",
+              "x": 4.0,
+              "y": 412.0,
+              "width": 712,
+              "height": 31,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "07B2DFF8E0FD3053B584A5FCA3B328BC",
+              "x": 14.0,
+              "y": 464.0,
+              "width": 120,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4889ADC2FCF3C015A60BFD094C62532B",
+              "x": 185.0,
+              "y": 464.0,
+              "width": 135,
+              "height": 16,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8C1785B8D1983C4635CB5CDB26C70C7A",
+              "x": 373.0,
+              "y": 464.0,
+              "width": 139,
+              "height": 34,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "B78C3206DF24F5E2CCC229E9A5F0FB93",
+              "x": 559.0,
+              "y": 464.0,
+              "width": 112,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6F6D1C51D8A1A624A664538A17DBBFDD",
+              "x": 0.0,
+              "y": 70.0,
+              "width": 180,
+              "height": 430,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "85CB507AD3E87EBAC1F6E2A4BD1D58B1",
+              "x": 177.0,
+              "y": 77.0,
+              "width": 165,
+              "height": 430,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8D7605CEFE6C502F42DF9576C86AED08",
+              "x": 339.0,
+              "y": 70.0,
+              "width": 214,
+              "height": 442,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F18E5ADE24981C90BEED7557A9404AE4",
+              "x": 550.0,
+              "y": 69.0,
+              "width": 184,
+              "height": 446,
+              "visible": true,
+              "opacity": 1
+            }
+          ],
+          "duration": 0
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "7C6FD9A476148EC8F2C1ED7A1C79C038",
+              "x": 14.0,
+              "y": 31.0,
+              "width": 435,
+              "height": 28,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "594578000D024466654F4BD5F73A21A7",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4D1D0C48DDF1F9B017D09F041265B666",
+              "x": -20.0,
+              "y": 69.0,
+              "width": 747,
+              "height": 323,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F906C51B2A0399D6D8DBC009FD914261",
+              "x": 4.0,
+              "y": 412.0,
+              "width": 712,
+              "height": 31,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "07B2DFF8E0FD3053B584A5FCA3B328BC",
+              "x": 14.0,
+              "y": 464.0,
+              "width": 120,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4889ADC2FCF3C015A60BFD094C62532B",
+              "x": 185.0,
+              "y": 464.0,
+              "width": 135,
+              "height": 16,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8C1785B8D1983C4635CB5CDB26C70C7A",
+              "x": 373.0,
+              "y": 464.0,
+              "width": 139,
+              "height": 34,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "B78C3206DF24F5E2CCC229E9A5F0FB93",
+              "x": 559.0,
+              "y": 464.0,
+              "width": 112,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6F6D1C51D8A1A624A664538A17DBBFDD",
+              "x": 0.0,
+              "y": 70.0,
+              "width": 180,
+              "height": 430,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "85CB507AD3E87EBAC1F6E2A4BD1D58B1",
+              "x": 177.0,
+              "y": 77.0,
+              "width": 165,
+              "height": 430,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8D7605CEFE6C502F42DF9576C86AED08",
+              "x": 339.0,
+              "y": 70.0,
+              "width": 214,
+              "height": 442,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F18E5ADE24981C90BEED7557A9404AE4",
+              "x": 550.0,
+              "y": 69.0,
+              "width": 184,
+              "height": 446,
+              "visible": true,
+              "opacity": 1
+            }
+          ],
+          "duration": 0.01
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "7C6FD9A476148EC8F2C1ED7A1C79C038",
+              "x": 14.0,
+              "y": 31.0,
+              "width": 435,
+              "height": 28,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "594578000D024466654F4BD5F73A21A7",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4D1D0C48DDF1F9B017D09F041265B666",
+              "x": -20.0,
+              "y": 69.0,
+              "width": 747,
+              "height": 323,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F906C51B2A0399D6D8DBC009FD914261",
+              "x": 4.0,
+              "y": 412.0,
+              "width": 712,
+              "height": 31,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "07B2DFF8E0FD3053B584A5FCA3B328BC",
+              "x": 14.0,
+              "y": 464.0,
+              "width": 120,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4889ADC2FCF3C015A60BFD094C62532B",
+              "x": 185.0,
+              "y": 464.0,
+              "width": 135,
+              "height": 16,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8C1785B8D1983C4635CB5CDB26C70C7A",
+              "x": 373.0,
+              "y": 464.0,
+              "width": 139,
+              "height": 34,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "B78C3206DF24F5E2CCC229E9A5F0FB93",
+              "x": 559.0,
+              "y": 464.0,
+              "width": 112,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6F6D1C51D8A1A624A664538A17DBBFDD",
+              "x": 0.0,
+              "y": 70.0,
+              "width": 180,
+              "height": 430,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "85CB507AD3E87EBAC1F6E2A4BD1D58B1",
+              "x": 177.0,
+              "y": 77.0,
+              "width": 165,
+              "height": 430,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "8D7605CEFE6C502F42DF9576C86AED08",
+              "x": 339.0,
+              "y": 70.0,
+              "width": 214,
+              "height": 442,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F18E5ADE24981C90BEED7557A9404AE4",
+              "x": 550.0,
+              "y": 69.0,
+              "width": 184,
+              "height": 446,
+              "visible": true,
+              "opacity": 1
+            }
+          ],
+          "duration": 0.01
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "7C6FD9A476148EC8F2C1ED7A1C79C038",
+              "x": 14.0,
+              "y": 31.0,
+              "width": 435,
+              "height": 28,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "594578000D024466654F4BD5F73A21A7",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4D1D0C48DDF1F9B017D09F041265B666",
+              "x": -20.0,
+              "y": 69.0,
+              "width": 747,
+              "height": 323,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F906C51B2A0399D6D8DBC009FD914261",
+              "x": 4.0,
+              "y": 412.0,
+              "width": 712,
+              "height": 31,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "07B2DFF8E0FD3053B584A5FCA3B328BC",
+              "x": 14.0,
+              "y": 464.0,
+              "width": 120,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4889ADC2FCF3C015A60BFD094C62532B",
+              "x": 185.0,
+              "y": 464.0,
+              "width": 135,
+              "height": 16,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8C1785B8D1983C4635CB5CDB26C70C7A",
+              "x": 373.0,
+              "y": 464.0,
+              "width": 139,
+              "height": 34,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "B78C3206DF24F5E2CCC229E9A5F0FB93",
+              "x": 559.0,
+              "y": 464.0,
+              "width": 112,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6F6D1C51D8A1A624A664538A17DBBFDD",
+              "x": 0.0,
+              "y": 70.0,
+              "width": 180,
+              "height": 430,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "85CB507AD3E87EBAC1F6E2A4BD1D58B1",
+              "x": 177.0,
+              "y": 77.0,
+              "width": 165,
+              "height": 430,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "8D7605CEFE6C502F42DF9576C86AED08",
+              "x": 339.0,
+              "y": 70.0,
+              "width": 214,
+              "height": 442,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "F18E5ADE24981C90BEED7557A9404AE4",
+              "x": 550.0,
+              "y": 69.0,
+              "width": 184,
+              "height": 446,
+              "visible": true,
+              "opacity": 1
+            }
+          ],
+          "duration": 0.01
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "5B3C228486077A1DD322F13D0080292C",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "7C6FD9A476148EC8F2C1ED7A1C79C038",
+              "x": 14.0,
+              "y": 31.0,
+              "width": 435,
+              "height": 28,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "594578000D024466654F4BD5F73A21A7",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4D1D0C48DDF1F9B017D09F041265B666",
+              "x": -20.0,
+              "y": 69.0,
+              "width": 747,
+              "height": 323,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "F906C51B2A0399D6D8DBC009FD914261",
+              "x": 4.0,
+              "y": 412.0,
+              "width": 712,
+              "height": 31,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "07B2DFF8E0FD3053B584A5FCA3B328BC",
+              "x": 14.0,
+              "y": 464.0,
+              "width": 120,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4889ADC2FCF3C015A60BFD094C62532B",
+              "x": 185.0,
+              "y": 464.0,
+              "width": 135,
+              "height": 16,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8C1785B8D1983C4635CB5CDB26C70C7A",
+              "x": 373.0,
+              "y": 464.0,
+              "width": 139,
+              "height": 34,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "B78C3206DF24F5E2CCC229E9A5F0FB93",
+              "x": 559.0,
+              "y": 464.0,
+              "width": 112,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6F6D1C51D8A1A624A664538A17DBBFDD",
+              "x": 0.0,
+              "y": 70.0,
+              "width": 180,
+              "height": 430,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "85CB507AD3E87EBAC1F6E2A4BD1D58B1",
+              "x": 177.0,
+              "y": 77.0,
+              "width": 165,
+              "height": 430,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "8D7605CEFE6C502F42DF9576C86AED08",
+              "x": 339.0,
+              "y": 70.0,
+              "width": 214,
+              "height": 442,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "F18E5ADE24981C90BEED7557A9404AE4",
+              "x": 550.0,
+              "y": 69.0,
+              "width": 184,
+              "height": 446,
+              "visible": false,
+              "opacity": 1
+            }
+          ],
+          "duration": 0.01
+        }
+      ]
+    },
+    {
+      "id": "slide-005",
+      "sourceId": "7AAA9317-8F97-4C83-BDB4-0C169B2BD990",
+      "title": "New technologies require new microbial data analysis tools",
+      "textures": {
+        "932FFAB5D8D96B7A68F1634F02E4930D": {
+          "width": 66,
+          "height": 45,
+          "artwork": {
+            "src": "assets/bfc60c1dc65b96f70f8e.webp",
+            "x": 3.5,
+            "y": 5.5,
+            "width": 57.5,
+            "height": 32.0
+          },
+          "text": [],
+          "sourcePage": 19
+        },
+        "3183841E80F651345A4D3A5474674369": {
+          "width": 48,
+          "height": 27,
+          "artwork": {
+            "src": "assets/fbc464c76323d2fe319b.webp",
+            "x": 3.5,
+            "y": 3.5,
+            "width": 41.0,
+            "height": 20.0
+          },
+          "text": [],
+          "sourcePage": 7
+        },
+        "93B88F38DD2C8E4DBA7FE6B420813F76": {
+          "width": 695,
+          "height": 18,
+          "artwork": null,
+          "text": [
+            {
+              "text": "“The best thing about being a statistician is you get to play in everybody else's backyard.” (John Tukey)",
+              "x": 0.9775,
+              "y": 12.5729,
+              "width": 693.045,
+              "size": 15.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 15
+        },
+        "27211C2ED04CA6708F5F19E1769DBE0A": {
+          "width": 128,
+          "height": 9,
+          "artwork": null,
+          "text": [
+            {
+              "text": "https://www.mdpi.com/2073-4409/12/12/1559#",
+              "x": 1.179,
+              "y": 6.5899,
+              "width": 125.058,
+              "size": 6.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0,
+              "href": "https://www.mdpi.com/2073-4409/12/12/1559#"
+            }
+          ],
+          "sourcePage": 21
+        },
+        "1CC7254792E45A4533CBEF6DE58AC872": {
+          "width": 60,
+          "height": 20,
+          "artwork": {
+            "src": "assets/144751c965f08ef2b175.webp",
+            "x": 1.0,
+            "y": 1.5,
+            "width": 57.5,
+            "height": 17.0
+          },
+          "text": [],
+          "sourcePage": 6
+        },
+        "598CAED521FFBA4221AB359B1958B52F": {
+          "width": 186,
+          "height": 51,
+          "artwork": {
+            "src": "assets/fdbde8699c05b7dfacf9.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 183.0,
+            "height": 48.5
+          },
+          "text": [
+            {
+              "text": "Robotics high-throughput  ",
+              "x": 5.8468,
+              "y": 16.2965,
+              "width": 143.172,
+              "size": 12.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            },
+            {
+              "text": "perturbation & growth platforms  ",
+              "x": 5.8468,
+              "y": 29.3165,
+              "width": 176.928,
+              "size": 12.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 23
+        },
+        "FE95CD6282DD20FC4629D9D315B4853F": {
+          "width": 52,
+          "height": 19,
+          "artwork": {
+            "src": "assets/b3529c83e23ae1da36b4.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 49.5,
+            "height": 17.0
+          },
+          "text": [],
+          "sourcePage": 8
+        },
+        "6B412B9D8FF3DDDF7689500F37766F8D": {
+          "width": 722,
+          "height": 22,
+          "artwork": {
+            "src": "assets/f5cbe3d2f27d8ee4d16a.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 720.0,
+            "height": 20.0
+          },
+          "text": [],
+          "sourcePage": 2
+        },
+        "667F5740141EC6A7E25ECAE9C61D1C9F": {
+          "width": 254,
+          "height": 87,
+          "artwork": {
+            "src": "assets/763c377e26ca584a2833.webp",
+            "x": 1.5,
+            "y": 1.5,
+            "width": 251.5,
+            "height": 84.0
+          },
+          "text": [],
+          "sourcePage": 11
+        },
+        "FDCE30AD495238629210044A30655D46": {
+          "width": 67,
+          "height": 52,
+          "artwork": {
+            "src": "assets/e9bae58ed8e4fe5b5bdd.webp",
+            "x": 4.5,
+            "y": 6.5,
+            "width": 57.5,
+            "height": 40.0
+          },
+          "text": [],
+          "sourcePage": 13
+        },
+        "9C1A6B13243796CD43787A62843B6B6D": {
+          "width": 193,
+          "height": 126,
+          "artwork": {
+            "src": "assets/126431ad83067583b53a.webp",
+            "x": 9.5,
+            "y": 16.0,
+            "width": 182.0,
+            "height": 105.0
+          },
+          "text": [],
+          "sourcePage": 12
+        },
+        "B688D963FFCD26F44875CB80A3D314FA": {
+          "width": 190,
+          "height": 15,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Single-cell bacterial flow cytometry",
+              "x": 1.2459,
+              "y": 11.1581,
+              "width": 186.924,
+              "size": 12.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 17
+        },
+        "5A2347086D6ADF426500F6AAF3E8D16D": {
+          "width": 720,
+          "height": 540,
+          "artwork": {
+            "src": "assets/ccf202175476209f04e0.webp",
+            "x": 0.0,
+            "y": 0.0,
+            "width": 720.0,
+            "height": 540.0
+          },
+          "text": [],
+          "sourcePage": 1
+        },
+        "21873D8554EF38E6E7ED2956D8965649": {
+          "width": 113,
+          "height": 17,
+          "artwork": null,
+          "text": [
+            {
+              "text": "April 21, 2026:Wü",
+              "x": 1.2881,
+              "y": 12.2801,
+              "width": 111.076,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 3
+        },
+        "21EEEB694A00F17166241849B4ACF4EB": {
+          "width": 120,
+          "height": 145,
+          "artwork": {
+            "src": "assets/ab95e264ceb9021642a5.webp",
+            "x": 1.0,
+            "y": 1.5,
+            "width": 118.0,
+            "height": 142.5
+          },
+          "text": [],
+          "sourcePage": 22
+        },
+        "04C839F43FDC514DD4A073AEFDC64D38": {
+          "width": 167,
+          "height": 106,
+          "artwork": {
+            "src": "assets/69c9ee72b5375e7388ee.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 164.5,
+            "height": 103.5
+          },
+          "text": [],
+          "sourcePage": 16
+        },
+        "D49932ECB9A23E6C1C47149BD30C8D15": {
+          "width": 9,
+          "height": 12,
+          "artwork": null,
+          "text": [
+            {
+              "text": "5",
+              "x": 1.6917,
+              "y": 9.97,
+              "width": 6.116,
+              "size": 11.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 10
+        },
+        "1465607A2E5F4933DE51E31CAD8E7AE4": {
+          "width": 195,
+          "height": 17,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Life science seminar Würzburg",
+              "x": 0.0,
+              "y": 12.2801,
+              "width": 194.306,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 4
+        },
+        "0518E414810BA76E046A58ABB9B0EDF9": {
+          "width": 66,
+          "height": 47,
+          "artwork": {
+            "src": "assets/68a5ea241a440b595ef6.webp",
+            "x": 4.5,
+            "y": 6.0,
+            "width": 58.0,
+            "height": 34.0
+          },
+          "text": [],
+          "sourcePage": 20
+        },
+        "8AF3C1D2D9104ACAE4C207BF0CC8F51C": {
+          "width": 575,
+          "height": 14,
+          "artwork": {
+            "src": "assets/e67b80c05f9237d56a65.webp",
+            "x": 1.0,
+            "y": 1.0,
+            "width": 573.0,
+            "height": 11.0
+          },
+          "text": [],
+          "sourcePage": 5
+        },
+        "9E8BE371066741743F128854B23EC12C": {
+          "width": 223,
+          "height": 165,
+          "artwork": {
+            "src": "assets/f9645607bb4fc82989c2.webp",
+            "x": 109.0,
+            "y": 15.0,
+            "width": 112.5,
+            "height": 104.0
+          },
+          "text": [
+            {
+              "text": "16S rRNA ",
+              "x": 26.4115,
+              "y": 39.7005,
+              "width": 65.352,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            },
+            {
+              "text": "sequencing & ",
+              "x": 13.5665,
+              "y": 56.7005,
+              "width": 91.042,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            },
+            {
+              "text": "viral ",
+              "x": 44.3105,
+              "y": 73.7005,
+              "width": 29.554,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            },
+            {
+              "text": "metagenomics",
+              "x": 10.8505,
+              "y": 90.7005,
+              "width": 92.582,
+              "size": 14.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 25
+        },
+        "71F659AFD24339C3E7CA436E3EBBDB43": {
+          "width": 66,
+          "height": 49,
+          "artwork": {
+            "src": "assets/c2041d05854f93c8847f.webp",
+            "x": 4.5,
+            "y": 7.0,
+            "width": 58.0,
+            "height": 37.0
+          },
+          "text": [],
+          "sourcePage": 14
+        },
+        "EC85916063CC3F4D09CA3314D89ED4BE": {
+          "width": 61,
+          "height": 39,
+          "artwork": {
+            "src": "assets/dff3d8e42e551b728714.webp",
+            "x": 2.0,
+            "y": 2.0,
+            "width": 57.5,
+            "height": 36.0
+          },
+          "text": [],
+          "sourcePage": 24
+        },
+        "41F098A5F9F4434E4DDDACCC12326386": {
+          "width": 636,
+          "height": 26,
+          "artwork": null,
+          "text": [
+            {
+              "text": "New technologies require new microbial data analysis tools",
+              "x": 0.7496,
+              "y": 19.1736,
+              "width": 634.896,
+              "size": 24.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 9
+        },
+        "4AD562AF157B7FE8B45314C3B1576867": {
+          "width": 124,
+          "height": 25,
+          "artwork": {
+            "src": "assets/320aa3fe74b1bf62f625.webp",
+            "x": 1.5,
+            "y": 1.0,
+            "width": 121.5,
+            "height": 22.0
+          },
+          "text": [
+            {
+              "text": "Bacterial scRNA-seq",
+              "x": 5.5298,
+              "y": 16.443,
+              "width": 112.032,
+              "size": 12.0,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#000000",
+              "angle": -0.0
+            }
+          ],
+          "sourcePage": 18
+        }
+      },
+      "states": [
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "FE95CD6282DD20FC4629D9D315B4853F",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "41F098A5F9F4434E4DDDACCC12326386",
+              "x": 20.0,
+              "y": 32.0,
+              "width": 636,
+              "height": 26,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "D49932ECB9A23E6C1C47149BD30C8D15",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "667F5740141EC6A7E25ECAE9C61D1C9F",
+              "x": 429.0,
+              "y": 77.0,
+              "width": 254,
+              "height": 87,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "9C1A6B13243796CD43787A62843B6B6D",
+              "x": 261.0,
+              "y": 210.0,
+              "width": 193,
+              "height": 126,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "FDCE30AD495238629210044A30655D46",
+              "x": 433.0,
+              "y": 170.0,
+              "width": 67,
+              "height": 52,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "71F659AFD24339C3E7CA436E3EBBDB43",
+              "x": 197.0,
+              "y": 171.0,
+              "width": 66,
+              "height": 49,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "93B88F38DD2C8E4DBA7FE6B420813F76",
+              "x": 12.0,
+              "y": 493.0,
+              "width": 695,
+              "height": 18,
+              "visible": false,
+              "opacity": 1
+            },
+            {
+              "texture": "04C839F43FDC514DD4A073AEFDC64D38",
+              "x": 513.0,
+              "y": 336.0,
+              "width": 167,
+              "height": 106,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "B688D963FFCD26F44875CB80A3D314FA",
+              "x": 501.0,
+              "y": 318.0,
+              "width": 190,
+              "height": 15,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4AD562AF157B7FE8B45314C3B1576867",
+              "x": 494.0,
+              "y": 69.0,
+              "width": 124,
+              "height": 25,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "932FFAB5D8D96B7A68F1634F02E4930D",
+              "x": 434.0,
+              "y": 320.0,
+              "width": 66,
+              "height": 45,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "0518E414810BA76E046A58ABB9B0EDF9",
+              "x": 197.0,
+              "y": 313.0,
+              "width": 66,
+              "height": 47,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "27211C2ED04CA6708F5F19E1769DBE0A",
+              "x": 532.0,
+              "y": 445.0,
+              "width": 128,
+              "height": 9,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21EEEB694A00F17166241849B4ACF4EB",
+              "x": 47.0,
+              "y": 325.0,
+              "width": 120,
+              "height": 145,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "598CAED521FFBA4221AB359B1958B52F",
+              "x": 14.0,
+              "y": 279.0,
+              "width": 186,
+              "height": 51,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "EC85916063CC3F4D09CA3314D89ED4BE",
+              "x": 121.0,
+              "y": 315.0,
+              "width": 61,
+              "height": 39,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "9E8BE371066741743F128854B23EC12C",
+              "x": 20.0,
+              "y": 57.0,
+              "width": 223,
+              "height": 165,
+              "visible": true,
+              "opacity": 1
+            }
+          ],
+          "duration": 0
+        },
+        {
+          "objects": [
+            {
+              "texture": "5A2347086D6ADF426500F6AAF3E8D16D",
+              "x": 0.0,
+              "y": 0.0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "6B412B9D8FF3DDDF7689500F37766F8D",
+              "x": -1.0,
+              "y": 520.0,
+              "width": 722,
+              "height": 22,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21873D8554EF38E6E7ED2956D8965649",
+              "x": 604.0,
+              "y": 523.0,
+              "width": 113,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1465607A2E5F4933DE51E31CAD8E7AE4",
+              "x": 3.0,
+              "y": 524.0,
+              "width": 195,
+              "height": 17,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "8AF3C1D2D9104ACAE4C207BF0CC8F51C",
+              "x": -2.0,
+              "y": -1.0,
+              "width": 575,
+              "height": 14,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "1CC7254792E45A4533CBEF6DE58AC872",
+              "x": 661.0,
+              "y": 2.0,
+              "width": 60,
+              "height": 20,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "3183841E80F651345A4D3A5474674369",
+              "x": 618.0,
+              "y": -3.0,
+              "width": 48,
+              "height": 27,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "FE95CD6282DD20FC4629D9D315B4853F",
+              "x": 570.0,
+              "y": 1.0,
+              "width": 52,
+              "height": 19,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "41F098A5F9F4434E4DDDACCC12326386",
+              "x": 20.0,
+              "y": 32.0,
+              "width": 636,
+              "height": 26,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "D49932ECB9A23E6C1C47149BD30C8D15",
+              "x": 362.0,
+              "y": 524.0,
+              "width": 9,
+              "height": 12,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "667F5740141EC6A7E25ECAE9C61D1C9F",
+              "x": 429.0,
+              "y": 77.0,
+              "width": 254,
+              "height": 87,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "9C1A6B13243796CD43787A62843B6B6D",
+              "x": 261.0,
+              "y": 210.0,
+              "width": 193,
+              "height": 126,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "FDCE30AD495238629210044A30655D46",
+              "x": 433.0,
+              "y": 170.0,
+              "width": 67,
+              "height": 52,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "71F659AFD24339C3E7CA436E3EBBDB43",
+              "x": 197.0,
+              "y": 171.0,
+              "width": 66,
+              "height": 49,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "93B88F38DD2C8E4DBA7FE6B420813F76",
+              "x": 12.0,
+              "y": 493.0,
+              "width": 695,
+              "height": 18,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "04C839F43FDC514DD4A073AEFDC64D38",
+              "x": 513.0,
+              "y": 336.0,
+              "width": 167,
+              "height": 106,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "B688D963FFCD26F44875CB80A3D314FA",
+              "x": 501.0,
+              "y": 318.0,
+              "width": 190,
+              "height": 15,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "4AD562AF157B7FE8B45314C3B1576867",
+              "x": 494.0,
+              "y": 69.0,
+              "width": 124,
+              "height": 25,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "932FFAB5D8D96B7A68F1634F02E4930D",
+              "x": 434.0,
+              "y": 320.0,
+              "width": 66,
+              "height": 45,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "0518E414810BA76E046A58ABB9B0EDF9",
+              "x": 197.0,
+              "y": 313.0,
+              "width": 66,
+              "height": 47,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "27211C2ED04CA6708F5F19E1769DBE0A",
+              "x": 532.0,
+              "y": 445.0,
+              "width": 128,
+              "height": 9,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "21EEEB694A00F17166241849B4ACF4EB",
+              "x": 47.0,
+              "y": 325.0,
+              "width": 120,
+              "height": 145,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "598CAED521FFBA4221AB359B1958B52F",
+              "x": 14.0,
+              "y": 279.0,
+              "width": 186,
+              "height": 51,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "EC85916063CC3F4D09CA3314D89ED4BE",
+              "x": 121.0,
+              "y": 315.0,
+              "width": 61,
+              "height": 39,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "9E8BE371066741743F128854B23EC12C",
+              "x": 20.0,
+              "y": 57.0,
+              "width": 223,
+              "height": 165,
+              "visible": true,
+              "opacity": 1
+            }
+          ],
+          "duration": 0.01
+        }
+      ]
+    }
+  ]
+}

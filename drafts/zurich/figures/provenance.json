@@ -1,0 +1,59 @@
+{
+  "anja-portrait.png": {
+    "source": "https://bio-datascience.github.io/assets/anja-adamov.jpg",
+    "credit": "Anja Adamov; existing group website portrait"
+  },
+  "viet-portrait.png": {
+    "source": "https://bio-datascience.github.io/images/viet.png",
+    "credit": "Viet Tran; existing group website portrait"
+  },
+  "composition-data-canvas.svg": {
+    "source": "Editable conceptual diagram authored for the talk; not an empirical heatmap"
+  },
+  "classo-prior-art.png": {
+    "source": "papers/Simpson-et-al-2021-c-lasso.pdf, page 8, Figure 2 coefficient path (R2)",
+    "renderScale": 7
+  },
+  "spiec-prior-art.png": {
+    "source": "https://journals.plos.org/ploscompbiol/article/figure/image?download&size=large&id=10.1371/journal.pcbi.1004226.g001",
+    "credit": "Kurtz et al. (2015), Fig1, original large publisher image"
+  },
+  "netcomi-prior-art.png": {
+    "source": "https://bio-datascience.github.io/assets/b09c4b750423e9e5.jpg",
+    "credit": "NetCoMi workflow; existing homepage asset"
+  },
+  "spring-prior-art.png": {
+    "source": "https://www.frontiersin.org/files/Articles/449195/xml-images/fgene-10-00516-g0010.webp",
+    "credit": "Yoon et al. (2019), Fig1"
+  },
+  "simplex-geometry.svg": {
+    "source": "Exact vector geometry of the 2-simplex embedded in R3; two views of (.2,.3,.5)"
+  },
+  "ppi-central.svg": {
+    "source": "Specified PPI density; exact parameters in ppi-density-parameters.json"
+  },
+  "ppi-skewed.svg": {
+    "source": "Specified PPI density; exact parameters in ppi-density-parameters.json"
+  },
+  "ppi-multimodal.svg": {
+    "source": "Specified PPI density; exact parameters in ppi-density-parameters.json"
+  },
+  "cosmoda-microbiome-result.png": {
+    "source": "papers/Ostner-dissertation-including-BacSC.pdf, p172, Fig7b"
+  },
+  "cosmoda-lupus-result.png": {
+    "source": "papers/Ostner-dissertation-including-BacSC.pdf, p170, Fig6b"
+  },
+  "cosmoda-K.svg": {
+    "source": "Schematic sparsity pattern; not a fitted interaction matrix"
+  },
+  "cosmoda-network-benchmark.png": {
+    "source": "Ostner dissertation PDF p163; cosmoDA Fig2; n=80,s=2 and n=1000,s=7, p=100, 50 replicates",
+    "renderScale": 5
+  },
+  "family-*.svg": {
+    "source": "Ostner dissertation Sec2.1\u20132.2; Aitchison & Shen1980; Aitchison1985; Yu et al.2024 Eqs1.2,B.1,B.2",
+    "parameters": "simplex-family-parameters.json",
+    "status": "Illustrative exact specified densities, not empirical fits"
+  }
+}

@@ -1,0 +1,40 @@
+[
+  {
+    "paper": "Amstalden-et-al-2026-Salmonella.pdf",
+    "doi": "10.64898/2026.09.30.755304",
+    "firstPageCrop": [
+      40,
+      0,
+      555,
+      235
+    ],
+    "networkPage": 46,
+    "networkCrop": [
+      30,
+      355,
+      562,
+      570
+    ],
+    "panel": "Figure1c",
+    "interpretation": "Compound\u2013promoter response network; not a conditional-dependence graph."
+  },
+  {
+    "paper": "Zannoni-et-al-2026-Campylobacter.pdf",
+    "doi": "10.64898/2026.10.05.755907",
+    "firstPageCrop": [
+      40,
+      0,
+      555,
+      204
+    ],
+    "networkPage": 31,
+    "networkCrop": [
+      74,
+      520,
+      533,
+      711
+    ],
+    "panel": "Figure1f",
+    "interpretation": "Compound\u2013promoter response network; not a conditional-dependence graph."
+  }
+]

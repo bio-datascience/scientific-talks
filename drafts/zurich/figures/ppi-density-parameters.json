@@ -1,0 +1,89 @@
+[
+  {
+    "name": "central",
+    "eta": [
+      5.0,
+      5.0,
+      5.0
+    ],
+    "K": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "grid": 90,
+    "quadrature": "cell-centroid; area in (x1,x2) coordinates = 1/(2N^2)",
+    "display": "density divided by maximum on the displayed grid",
+    "integral": 1.0000000000000002
+  },
+  {
+    "name": "skewed",
+    "eta": [
+      1.0,
+      3.0,
+      7.0
+    ],
+    "K": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "grid": 90,
+    "quadrature": "cell-centroid; area in (x1,x2) coordinates = 1/(2N^2)",
+    "display": "density divided by maximum on the displayed grid",
+    "integral": 1.0
+  },
+  {
+    "name": "multimodal",
+    "eta": [
+      2.0,
+      2.0,
+      2.0
+    ],
+    "K": [
+      [
+        -40.00000000000001,
+        20.0,
+        20.0
+      ],
+      [
+        20.0,
+        -40.00000000000001,
+        20.0
+      ],
+      [
+        20.0,
+        20.0,
+        -40.00000000000001
+      ]
+    ],
+    "grid": 90,
+    "quadrature": "cell-centroid; area in (x1,x2) coordinates = 1/(2N^2)",
+    "display": "density divided by maximum on the displayed grid",
+    "integral": 1.0
+  }
+]

@@ -1,0 +1,160 @@
+% Working mathematical companion. Include in a LaTeX document with amsmath,
+% amssymb and Unicode-capable fonts. math-arc.tex is generated from deck.json.
+\section*{Microbial data science across scales: modeling resource}
+The talk follows measured data through statistical questions, models, computation,
+and applications. The data units change between blocks; notation below records
+those changes explicitly. This is a working source companion, not a new paper.
+
+\subsection*{Compositional observations and outcomes}
+Let $C\in\mathbb N_0^{n\times p}$ denote sequencing counts, $N_i=\sum_jC_{ij}$
+the library size, and $x_i=C_{i\cdot}/N_i$ a composition when $N_i>0$.
+$X\in\mathbb R^{n\times p}$ stacks compositions by sample. Logarithmic models
+require positive entries: the zero-handling rule belongs to the analysis, not the
+simplex definition. $L=\log X$ is entrywise. The outcome $y_i$ may be continuous,
+binary or another response; its loss or link is specified separately from the
+model for $x_i$. $\eta_i$ is the linear predictor, $\beta_0$ an intercept and
+$\beta\in\mathbb R^p$ leaf-feature coefficients. Non-compositional covariates
+are $v_i$ with coefficients $\gamma$, and $V$ is their design matrix.
+
+All-pairs log ratios use coefficients $a_{jk}$ for $j<k$. Setting
+\[
+\beta_j=\sum_{k>j}a_{jk}-\sum_{k<j}a_{kj}
+\]
+gives the same predictor with $\mathbf1^\top\beta=0$. Thus a redundant
+$p(p-1)/2$-feature representation is replaced by $p$ coefficients and one
+constraint. The parameterization equivalence does not identify their different
+$\ell_1$ penalties. In sparse fits, $\lambda\ge0$ is a tuning parameter;
+the intercept is not penalized. Path-following and proximal splitting are
+available in c-lasso, depending on formulation. Concomitant scale formulas in the
+appendix use a stated pedagogical normalization; code objectives may rescale it.
+
+For trac, non-root node $u$ has descendant-leaf set $\mathcal L_u$.
+Define $A_{ju}=\mathbf1\{j\in\mathcal L_u\}$ and $s_u=|\mathcal L_u|^{-1}$.
+Then $G=(\log X)A\operatorname{diag}(s)$ has entries equal to log geometric
+means, and $\beta=A\operatorname{diag}(s)\alpha$. Its zero-sum node constraint
+implies the leaf zero-sum constraint since each normalized descendant column sums
+to one. The separate penalty weights are $\omega_u=|\mathcal L_u|^{-a}$,
+with $a=1$ by default. Averaging factors $s_u$ must not be applied again to the
+penalty. Both regression and classification use the same design and constraint:
+$\ell(y,\eta)=(y-\eta)^2/2$ for regression, and
+$\ell(y,\eta)=(1-y\eta)_+^2$ for the binary classification score with
+$y\in\{-1,+1\}$. The intercept $\alpha_0$ is unpenalized. Non-compositional
+covariates enter as $v_i^\top\gamma$ with a separate relative penalty weight,
+and are not included in the zero-sum constraint. This follows Bien et al. (2021)
+Eq.2 and the current trac-m manuscript Eqs.3--6. Lin, Shi, Feng and Li (2014),
+Biometrika101(4),785--797, DOI10.1093/biomet/asu031, is the sparse
+log-contrast model citation; c-lasso is cited for software and computation.
+In trac-m, $R$ denotes candidate log-ratio features, and screening/training and
+held-out inference samples must be distinguished.
+
+\subsection*{Distributions and network models}
+The simplex is $\Delta^{p-1}=\{x\ge0:\mathbf1^\top x=1\}$.
+Logistic-normal coordinates $z\in\mathbb R^{p-1}$ have mean $\mu$ and positive
+definite covariance $\Sigma$; $\Omega=\Sigma^{-1}$ is their precision.
+Dirichlet parameters $\alpha_j>0$ are concentration parameters, distinct from
+trac's node coefficients by context. In Aitchison and power-interaction densities,
+$K$ is a symmetric interaction matrix, $\eta$ a linear natural parameter, and
+$a,b$ powers; logarithmic cases are separately defined limits with additional
+normalizability restrictions. $K\mathbf1=0$ is imposed in the displayed
+Aitchison parameterization. Positive-power compact-domain models do not in
+general require positive definite $K$.
+
+ALR and CLR describe the same compositional distribution in different coordinates.
+With $B=[I_{p-1},-\mathbf1]$, $H=I_p-\mathbf1\mathbf1^\top/p$, and
+$A=H[I_{p-1};0]$, $z=B\log x$ and $w=H\log x=Az$, hence
+\[
+\Sigma_w=A\Sigma_zA^\top,\qquad \Sigma_z=B\Sigma_wB^\top.
+\]
+$\Sigma_w$ is singular. Coordinate changes do not preserve arbitrary precision
+sparsity. The graphical-lasso objective uses a nonsingular Gaussian coordinate
+model and empirical covariance $S$. SPIEC-EASI uses CLR covariance/neighborhood
+estimation to approximate a latent log-abundance graph under its assumptions;
+this is not the ordinary matrix inverse of singular empirical CLR covariance.
+Edges indicate conditional associations in the chosen model, not causal effects.
+NetCoMi supplies network construction, comparison and analysis infrastructure.
+
+cosmoDA combines covariate-dependent abundance parameters with an interaction
+matrix $K$. Its sparse score-matching objective avoids the density normalizer.
+A covariate is denoted $v$ here to keep $z(u)$ available for spatial latent codes.
+Differential abundance is model- and reference-dependent; proportions do not by
+themselves identify changes in absolute organism counts. Reference paper figures
+retain original symbols, with this crosswalk supplying the talk notation.
+
+\subsection*{Bacterial single cells and transport}
+BacSC's input matrix contains counts, not compositions. Poisson thinning
+$C^{(1)}\mid C\sim\mathrm{Binomial}(C,\rho)$ with $C^{(2)}=C-C^{(1)}$
+produces independent parts marginally under fixed Poisson intensities; the parts
+are not independent conditional on their sum. VST/scaling and estimated dispersion
+must be checked separately. $r$ denotes SVD rank. Reconstruction-based dimension
+selection and synthetic-negative-control differential-expression correction are
+different procedures.
+
+In biscot, $\pi_k,\omega_\ell$ are mixture weights; $\mu_k,\nu_\ell$ means;
+$\Sigma_k,\Lambda_\ell$ covariances; and $\Gamma$ a coupling of mixture components.
+Gaussian component Wasserstein costs are followed by mixture coupling, alignment
+and label/gene transfer. A GMM component is not automatically a biological cell
+type, and component-restricted coupling is not the unrestricted Wasserstein
+distance between arbitrary mixture densities. Gene overlays on cytometry are
+inferred from unpaired data.
+
+\subsection*{Spatial autoencoding and interactions}
+See the accompanying Leander skill's source/model notes for the full paper map.
+$u,v\in W\subset\mathbb R^2$ are physical locations, $c,m\in\mathcal C$ marks,
+and $\mathcal X=\{(u_i,c_i)\}_{i=1}^N$ the observed configuration. Host points
+are cell centroids; microbial points are read/bin--genus observations. $S_c$
+is the allowed support for mark $c$; tissue supports hosts while tissue and
+lumen support microbial reads.
+
+$\xi(u)$ is type-corrected, smoothed host expression; $z(u)$ is its latent code.
+The reference encoder uses 114 genes; the case-study gene sets differ. SI-VAE
+(Sturm, Bensalem and Sbalzarini, ICLR2026) inspires point-process-informed spatial
+autoencoding. SI-VAE has image-level representations, whereas this model yields a
+spatial field. Conditional on the input, this is not a Cox random-intensity model.
+
+$\lambda_c$ is the first-order marked intensity, $\Lambda$ the ground intensity,
+and $p_c$ a mark probability. $\varphi(r,c,m)$ is the fitted pairwise potential,
+$S(u,c\mid\mathcal X)$ its neighbor sum and $\lambda^*$ the Papangelou conditional
+intensity. $g$ saturates positive interaction scores; $\kappa_{\rm hc}$ and
+$h_{\rm hc}$ give a large but finite host-only exclusion penalty. The pseudolikelihood
+point term excludes the point itself, and the integral uses mark-specific supports.
+Smoothing beyond the interaction range separates imposed scales without proving
+identifiability. $\rho_c$ is a contact scale, and $I_{\rm rel}$ integrates over
+one to two dimensionless contact diameters.
+
+G511 and E514 are one healthy and one tumor-bearing ileum section. Five
+initializations per section quantify optimization variability, not biological
+replication. $\Delta I_{\rm rel}=I_{\rm rel}^{E514}-I_{\rm rel}^{G511}$ is a
+section comparison. Its refit-based stars do not establish a population tumor
+effect. Density, composition and genus-dependent thinning also differ.
+
+\subsection*{Perturbation screens}
+MolE learns molecular representations from unlabeled graphs, then supervised
+predictors use measured activity labels. DGrowthR's $x(t)$ is a latent growth
+trajectory, not a composition; $t$ is time, $r$ a replicate index, $g$ a noise
+nugget, and $d$ a kernel length parameter. The differential-growth statistic
+$T=\ell_1-\ell_0$ is a fitted log-likelihood difference, not a Bayes factor.
+Permutations preserve whole replicate curves and require exchangeability.
+
+In permApprox, $B$ is the permutation budget, $t_\star$ the tail threshold,
+$k$ the number of exceedances, and $\sigma>0,\xi$ generalized Pareto scale and
+shape. Support-constrained fitting extends beyond the observed excess. This
+provides an approximation to small tail probabilities; it is a prospective
+computational connection here, not a claim that the published DGrowthR code
+already uses permApprox. It does not make permutation testing exact with a small
+budget.
+
+The closing biological applications use the original Würzburg screening and growth panels, linked to Amstalden et al. (2026), DOI10.64898/2026.09.30.755304, and Zannoni et al. (2026), DOI10.64898/2026.10.05.755907. They are source-talk panels; they are not a newly extracted summary of every result in those preprints.
+
+DStressR uses log reporter and growth summaries $L_i,G_i$ and reporter-specific
+slope $\alpha_a$, which are scalar quantities distinct from the compositional
+design $L$ and trac coefficients $\alpha$. Reporter index $a$, perturbation $j$,
+and technical covariates $v_i$ define the design. $\delta_{aj}$ is the total
+calibrated perturbation contrast; subtracting a panel mean yields a relative
+contrast, not a causal gene-specific effect. Moderation and multiplicity operate
+on the stated family of estimable contrasts.
+
+\section*{Displayed equations in deck order}
+\input{math-arc.tex}
+
+% Biological application panels: Amstalden et al.2026 Figure1c (PDFp46), Zannoni et al.2026 Figure1f (PDFp31).
+% Edges denote compound-promoter perturbation responses; these are not conditional-dependence graphs. Both screens use26promoters and2415compounds (Figure1 legends).

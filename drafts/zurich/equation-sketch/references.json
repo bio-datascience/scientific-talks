@@ -1,0 +1,57 @@
+[
+  {
+    "authors": "Aitchison, J. & Bacon-Shone, J. (1984).",
+    "title": "Log contrast models for experiments with mixtures.",
+    "venue": "Biometrika 71(2), 323–330.",
+    "url": "https://doi.org/10.1093/biomet/71.2.323"
+  },
+  {
+    "authors": "Simpson, L., Combettes, P. L. & Müller, C. L. (2021).",
+    "title": "c-lasso — a Python package for constrained sparse and robust regression and classification.",
+    "venue": "JOSS 6(57), 2844.",
+    "url": "https://doi.org/10.21105/joss.02844"
+  },
+  {
+    "authors": "Combettes, P. L. & Müller, C. L. (2020).",
+    "title": "Perspective maximum likelihood-type estimation via proximal decomposition.",
+    "venue": "Electronic Journal of Statistics 14(1), 207–238.",
+    "url": "https://doi.org/10.1214/19-EJS1662"
+  },
+  {
+    "authors": "Bien, J., Yan, X., Simpson, L. & Müller, C. L. (2021).",
+    "title": "Tree-aggregated predictive modeling of microbiome data.",
+    "venue": "Scientific Reports.",
+    "url": "https://doi.org/10.1038/s41598-021-93645-3"
+  },
+  {
+    "authors": "Kolb, C., Müller, C. L., Bischl, B. & Rügamer, D. (2026).",
+    "title": "Smoothing the Edges: Smooth Optimization for Sparse Regularization using Hadamard Overparametrization.",
+    "venue": "Machine Learning.",
+    "url": "https://doi.org/10.1007/s10994-026-06997-0"
+  },
+  {
+    "authors": "Feldl, M. et al. (2025).",
+    "title": "Statistical end-to-end analysis of large-scale microbial growth data with DGrowthR.",
+    "venue": "bioRxiv preprint.",
+    "url": "https://doi.org/10.1101/2025.03.25.645164"
+  },
+  {
+    "authors": "Vlasovets, O., Schaipp, F., Simpson, L., Bolyen, E., Caporaso, J. G. & Müller, C. L. (2026).",
+    "title": "Sparse regression, classification, and microbial network estimation in QIIME 2 with q2-classo and q2-gglasso.",
+    "venue": "Current manuscript; publication status and identifier to verify.",
+    "url": "",
+    "source": "/Users/cmueller/Documents/ChatGPT/Atacama-q2-gglasso-q2-classo-tutorial/outputs/_Application_Note__High_dimensional_regression_and_network_inference_in_QIIME_2_with_q2_classo_and_q2_gglasso/02_manuscript_latest/main.tex"
+  },
+  {
+    "authors": "Ostner, J., Kirk, T., Olayo-Alarcon, R., Thöming, J. G., Rosenthal, A. Z., Häussler, S. & Müller, C. L. (2024).",
+    "title": "BacSC: A general workflow for bacterial single-cell RNA sequencing data analysis.",
+    "venue": "bioRxiv preprint.",
+    "url": "https://doi.org/10.1101/2024.06.22.600071"
+  },
+  {
+    "authors": "Adamov, A., Müller, C. L. & Bokulich, N. A. (2026).",
+    "title": "Target-driven optimization of feature representation and model selection for microbiome sequencing data with ritme.",
+    "venue": "Patterns.",
+    "url": "https://doi.org/10.1016/j.patter.2026.101731"
+  }
+]

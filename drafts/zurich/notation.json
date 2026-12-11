@@ -1,0 +1,87 @@
+{
+  "common": [
+    {
+      "symbol": "n, p",
+      "meaning": "observations and measured features; dimensions stated locally"
+    },
+    {
+      "symbol": "X; x_i",
+      "meaning": "data matrix and observation; compositional and count domains explicitly distinguished"
+    },
+    {
+      "symbol": "L=log X; G=L A diag(s); R",
+      "meaning": "log-feature design; geometric-mean tree design (A: descendant membership, s: reciprocal leaf counts); pairwise log-ratio design"
+    },
+    {
+      "symbol": "V; v_i",
+      "meaning": "non-compositional covariate matrix and observation vector; scalar v in cosmoDA"
+    },
+    {
+      "symbol": "beta; alpha; gamma",
+      "meaning": "leaf coefficients; tree-node coefficients; covariate coefficients"
+    },
+    {
+      "symbol": "u; z(u); mathcal X",
+      "meaning": "spatial location; latent field; marked point configuration"
+    }
+  ],
+  "localExceptions": [
+    "Hadamard factors u,v retain the paper’s notation within that clearly labeled block.",
+    "DGrowthR x(t) denotes a latent trajectory, not a compositional vector; time argument distinguishes it.",
+    "DStressR L_i,G_i are log reporter and growth summaries, distinct from design matrices by their scalar indices.",
+    "BacSC X denotes counts; Y denotes variance-stabilized/scaled expression.",
+    "K denotes a component count in the GMM and an interaction matrix in cosmoDA, each introduced locally.",
+    "Original scientific figure lettering is unchanged; explicit crosswalks are provided."
+  ],
+  "changes": [
+    {
+      "slide": "slide-091",
+      "title": "c-lasso: sparse estimation with constraints",
+      "object": "m2",
+      "before": "\\[\\min_{\\beta:\\,C\\beta=0}\\;\\frac{\\|y-Z\\beta\\|_2^2}{2n}+\\lambda\\|\\beta\\|_1,\\qquad Z=\\log X.\\]",
+      "after": "\\[\\min_{\\beta:\\,C\\beta=0}\\;\\frac{\\|y-L\\beta\\|_2^2}{2n}+\\lambda\\|\\beta\\|_1,\\qquad L=\\log X.\\]"
+    },
+    {
+      "slide": "slide-091",
+      "title": "c-lasso: sparse estimation with constraints",
+      "object": "m3",
+      "before": "\\[\\min_{\\beta,\\sigma>0}\\;\\frac{\\|y-Z\\beta\\|_2^2}{2n\\sigma}+\\frac\\sigma2+\\lambda\\|\\beta\\|_1\\quad\\text{s.t. }C\\beta=0.\\]",
+      "after": "\\[\\min_{\\beta,\\sigma>0}\\;\\frac{\\|y-L\\beta\\|_2^2}{2n\\sigma}+\\frac\\sigma2+\\lambda\\|\\beta\\|_1\\quad\\text{s.t. }C\\beta=0.\\]"
+    },
+    {
+      "slide": "slide-093",
+      "title": "trac-m: screening and interpretable log-ratios",
+      "object": "m2",
+      "before": "\\[\\eta_i=\\alpha_0+g_i^\\top\\alpha+u_i^\\top\\alpha_{\\rm cov},\\qquad\\ell_{\\rm sh}(t)=(1-t)_+^2.\\]",
+      "after": "\\[\\eta_i=\\alpha_0+g_i^\\top\\alpha+v_i^\\top\\gamma,\\qquad\\ell_{\\rm sh}(t)=(1-t)_+^2.\\]"
+    },
+    {
+      "slide": "slide-093",
+      "title": "trac-m: screening and interpretable log-ratios",
+      "object": "m3",
+      "before": "\\[\\min\\;\\frac1{n_{\\rm tr}}\\sum_{i\\in\\mathcal D_{\\rm tr}}\\ell_{\\rm sh}(y_i\\eta_i)+\\lambda(\\|\\omega\\odot\\alpha\\|_1+w_1\\|\\alpha_{\\rm cov}\\|_1)\\]",
+      "after": "\\[\\min\\;\\frac1{n_{\\rm tr}}\\sum_{i\\in\\mathcal D_{\\rm tr}}\\ell_{\\rm sh}(y_i\\eta_i)+\\lambda(\\|\\omega\\odot\\alpha\\|_1+w_1\\|\\gamma\\|_1)\\]"
+    },
+    {
+      "slide": "slide-093",
+      "title": "trac-m: screening and interpretable log-ratios",
+      "object": "m4",
+      "before": "\\[\\text{s.t. }\\mathbf1^\\top\\alpha=0;\\qquad Z_{i,(l,m)}=G_{il}-G_{im}.\\]",
+      "after": "\\[\\text{s.t. }\\mathbf1^\\top\\alpha=0;\\qquad R_{i,(l,m)}=G_{il}-G_{im}.\\]"
+    },
+    {
+      "slide": "slide-105",
+      "title": "DStressR: construct and model the response",
+      "object": "1",
+      "before": "\\[y_i^\\star=\\mu_a+\\delta_{a,j_i}+x_i^\\top\\gamma_a+\\varepsilon_i,\\qquad\\delta_{a0}=0.\\]",
+      "after": "\\[y_i^\\star=\\mu_a+\\delta_{a,j_i}+v_i^\\top\\gamma_a+\\varepsilon_i,\\qquad\\delta_{a0}=0.\\]"
+    },
+    {
+      "slide": "slide-106",
+      "title": "DStressR: distinguish the inferential targets",
+      "object": "0",
+      "before": "\\[\\Delta y_{aj}^{\\rm tot}=\\mu_y(a,j;x^\\star)-\\mu_y(a,0;x^\\star)=\\delta_{aj}.\\]",
+      "after": "\\[\\Delta y_{aj}^{\\rm tot}=\\mu_y(a,j;v^\\star)-\\mu_y(a,0;v^\\star)=\\delta_{aj}.\\]"
+    }
+  ]
+}

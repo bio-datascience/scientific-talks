@@ -1,0 +1,6460 @@
+{
+  "position": 46,
+  "sourceFigure": {
+    "file": "papers/Ostner-dissertation-including-BacSC.pdf",
+    "page": 155,
+    "figure": "1a"
+  },
+  "slides": [
+    {
+      "id": "slide-026",
+      "sourceId": "cosmoda-bridge",
+      "title": "cosmoDA: model dependence when testing abundance",
+      "textures": {
+        "heading": {
+          "width": 720,
+          "height": 540,
+          "artwork": null,
+          "text": [
+            {
+              "text": "cosmoDA: model dependence when testing abundance",
+              "x": 22,
+              "y": 50,
+              "width": 0,
+              "size": 24,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            },
+            {
+              "text": "Compositional score matching for differential abundance",
+              "x": 25,
+              "y": 90,
+              "width": 0,
+              "size": 17,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            }
+          ]
+        },
+        "dep": {
+          "width": 527,
+          "height": 417,
+          "artwork": {
+            "src": "figures/cosmoda-dependence.png",
+            "x": 0,
+            "y": 0,
+            "width": 527,
+            "height": 417
+          },
+          "text": []
+        },
+        "explain": {
+          "width": 720,
+          "height": 540,
+          "artwork": null,
+          "text": []
+        },
+        "density": {
+          "width": 670,
+          "height": 85,
+          "artwork": null,
+          "text": [],
+          "math": "\\[p(x\\mid v)\\propto\\exp\\!\\left\\{-\\frac1{2a}(x^a)^\\top Kx^a+\\frac1b(\\eta_0+v\\eta_1)^\\top x^b\\right\\}.\\]",
+          "mathSize": 19
+        },
+        "source": {
+          "width": 720,
+          "height": 540,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Ostner, Li & Müller (2026), Statistics in Medicine · Fig. 1a from manuscript version",
+              "x": 25,
+              "y": 505,
+              "width": 0,
+              "size": 11,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            }
+          ]
+        },
+        "zurich-footer": {
+          "width": 720,
+          "height": 540,
+          "artwork": null,
+          "text": [
+            {
+              "text": "DML3 seminar · University of Zurich",
+              "x": 4,
+              "y": 535,
+              "width": 0,
+              "size": 11,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            },
+            {
+              "text": "26",
+              "x": 359,
+              "y": 535,
+              "width": 0,
+              "size": 11,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            },
+            {
+              "text": "December 10, 2026",
+              "x": 610,
+              "y": 535,
+              "width": 0,
+              "size": 11,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            }
+          ]
+        },
+        "notation-key": {
+          "width": 720,
+          "height": 540,
+          "artwork": null,
+          "text": [
+            {
+              "text": "K: interactions · η₁: covariate effects · a, b > 0",
+              "x": 25,
+              "y": 488,
+              "width": 0,
+              "size": 12,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            }
+          ]
+        },
+        "interaction-matrix": {
+          "width": 720,
+          "height": 540,
+          "artwork": {
+            "src": "figures/cosmoda-K.svg",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540
+          },
+          "text": [
+            {
+              "text": "Interaction matrix K",
+              "x": 425,
+              "y": 135,
+              "width": 0,
+              "size": 18,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            },
+            {
+              "text": "Sparse off-diagonal entries",
+              "x": 408,
+              "y": 295,
+              "width": 0,
+              "size": 15,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0
+            }
+          ]
+        },
+        "sparse-fit": {
+          "width": 670,
+          "height": 65,
+          "artwork": null,
+          "text": [],
+          "math": "\\[\\widehat\\theta\\in\\arg\\min_\\theta\\ \\widehat L_{\\rm SM}(\\theta)+\\lambda\\|\\operatorname{vec}(K_{\\rm off})\\|_1.\\]",
+          "mathSize": 20
+        },
+        "appendix-link": {
+          "width": 720,
+          "height": 540,
+          "artwork": null,
+          "text": [
+            {
+              "text": "Appendix",
+              "x": 24,
+              "y": 510,
+              "width": 0,
+              "size": 10.5,
+              "family": "Helvetica",
+              "weight": "300",
+              "style": "normal",
+              "fill": "#0a5416",
+              "angle": 0,
+              "href": "#/slide-098/0"
+            }
+          ]
+        }
+      },
+      "states": [
+        {
+          "objects": [
+            {
+              "texture": "heading",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "zurich-footer",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "objects": [
+            {
+              "texture": "heading",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "dep",
+              "x": 67.30215827338131,
+              "y": 115,
+              "width": 240,
+              "height": 190,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "zurich-footer",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "objects": [
+            {
+              "texture": "heading",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "dep",
+              "x": 67.30215827338131,
+              "y": 115,
+              "width": 240,
+              "height": 190,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "explain",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "zurich-footer",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "objects": [
+            {
+              "texture": "heading",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "dep",
+              "x": 67.30215827338131,
+              "y": 115,
+              "width": 240,
+              "height": 190,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "explain",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "density",
+              "x": 25,
+              "y": 325,
+              "width": 670,
+              "height": 65,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "zurich-footer",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "objects": [
+            {
+              "texture": "heading",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "dep",
+              "x": 67.30215827338131,
+              "y": 115,
+              "width": 240,
+              "height": 190,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "explain",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "density",
+              "x": 25,
+              "y": 325,
+              "width": 670,
+              "height": 65,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "source",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "notation-key",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "zurich-footer",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            }
+          ]
+        },
+        {
+          "objects": [
+            {
+              "texture": "heading",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "dep",
+              "x": 67.30215827338131,
+              "y": 115,
+              "width": 240,
+              "height": 190,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "explain",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "density",
+              "x": 25,
+              "y": 325,
+              "width": 670,
+              "height": 65,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "source",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "notation-key",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "interaction-matrix",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "sparse-fit",
+              "x": 25,
+              "y": 408,
+              "width": 670,
+              "height": 65,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "zurich-footer",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            },
+            {
+              "texture": "appendix-link",
+              "x": 0,
+              "y": 0,
+              "width": 720,
+              "height": 540,
+              "visible": true,
+              "opacity": 1
+            }
+          ]
+        }
+      ],
+      "notes": "Source: cosmoDA manuscript Eq4 and Fig1a in Ostner dissertation p155. Panel1a only; standalone equation rebuilt as editable TeX. Published reference Ostner, Li & Müller2026, Statistics in Medicine DOI10.1002/sim.70534. x is one composition, z scalar covariate (renamed from source y); K symmetric with K1=0, exponents a,b>0 shown, zero-exponent log limits omitted. eta1 is direct covariate parameter conditional on this model, not an experimentally identified causal effect. Main point: marginal abundance changes can arise through dependence. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct. Sparse K graphic is conceptual, not a fitted result. Off-diagonal regularization determines the interaction support; no generic causal or conditional-independence interpretation claimed. Density is for positive powers; log-power limits require their own integrability conditions. Zurich crosswalk: original covariate y, earlier slide z -> scalar v. Spatial latent field z(u) remains distinct.",
+      "section": "Community modeling · 14 min",
+      "review": {
+        "status": "keep",
+        "reason": "User-approved cosmoDA → spatial bridge.",
+        "previousPosition": null
+      }
+    }
+  ],
+  "reference": {
+    "authors": "Ostner, J., Li, H. & Müller, C. L. (2026).",
+    "title": "Score Matching for Differential Abundance Testing of Compositional High-Throughput Sequencing Data.",
+    "venue": "Statistics in Medicine 45:e70534.",
+    "url": "https://doi.org/10.1002/sim.70534"
+  }
+}

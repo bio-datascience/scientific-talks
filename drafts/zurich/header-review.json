@@ -1,0 +1,748 @@
+{
+  "policy": "Helvetica Light, normal, source green #0a5416. Preserve sizes, geometry and reveal states. Title slide excluded.",
+  "headers": [
+    {
+      "slide": 2,
+      "text": "What’s common here?",
+      "size": 26.0
+    },
+    {
+      "slide": 3,
+      "text": "Microbes come in numbers…",
+      "size": 26.0
+    },
+    {
+      "slide": 4,
+      "text": "Microbial data analysis across scales ",
+      "size": 26.0
+    },
+    {
+      "slide": 5,
+      "text": "New technologies require new microbial data analysis tools",
+      "size": 24.0
+    },
+    {
+      "slide": 6,
+      "text": "New technologies require new microbial data analysis tools",
+      "size": 24.0
+    },
+    {
+      "slide": 7,
+      "text": "Single cell technology is transforming human biology",
+      "size": 23.0
+    },
+    {
+      "slide": 8,
+      "text": "Single cell technology is transforming human biology",
+      "size": 23.0
+    },
+    {
+      "slide": 9,
+      "text": "Microbial single-cell technology is coming of age…",
+      "size": 23.0
+    },
+    {
+      "slide": 10,
+      "text": "Two other single-cell RNA-seq protocols",
+      "size": 23.0
+    },
+    {
+      "slide": 11,
+      "text": "Established protocols available for eukaryotic scRNA-seq",
+      "size": 23.0
+    },
+    {
+      "slide": 12,
+      "text": "Workflow overview",
+      "size": 25.0
+    },
+    {
+      "slide": 13,
+      "text": "Current workflow for eukaryotic scRNA-Seq analysis",
+      "size": 25.0
+    },
+    {
+      "slide": 14,
+      "text": "Current workflow for eukaryotic scRNA-Seq analysis",
+      "size": 25.0
+    },
+    {
+      "slide": 15,
+      "text": "Current workflow for eukaryotic scRNA-Seq analysis",
+      "size": 25.0
+    },
+    {
+      "slide": 16,
+      "text": "Testing cell-type compositional differences",
+      "size": 25.0
+    },
+    {
+      "slide": 17,
+      "text": "Back to bacteria…",
+      "size": 23.0
+    },
+    {
+      "slide": 18,
+      "text": "Bacterial scRNA-seq data analysis workflow",
+      "size": 33.0
+    },
+    {
+      "slide": 19,
+      "text": "BacSC analyzes diverse single cell data",
+      "size": 33.0
+    },
+    {
+      "slide": 20,
+      "text": "Bacterial scRNA-seq characteristics",
+      "size": 33.0
+    },
+    {
+      "slide": 21,
+      "text": "Bacterial scRNA-seq characteristics",
+      "size": 33.0
+    },
+    {
+      "slide": 22,
+      "text": "BacSC introduces new statistical concepts to single cell analysis",
+      "size": 24.0
+    },
+    {
+      "slide": 23,
+      "text": "Statistically valid inference of differential genes and  cell types",
+      "size": 24.0
+    },
+    {
+      "slide": 24,
+      "text": "Inferred cell types in B. subtilis with min. media",
+      "size": 24.0
+    },
+    {
+      "slide": 25,
+      "text": "Inferred cell types in B. subtilis with min. media",
+      "size": 24.0
+    },
+    {
+      "slide": 26,
+      "text": "Zoom into transcriptional profile of two cell types",
+      "size": 28.0
+    },
+    {
+      "slide": 27,
+      "text": "Open questions and extensions",
+      "size": 28.0
+    },
+    {
+      "slide": 28,
+      "text": "New technologies require new microbial data analysis tools",
+      "size": 24.0
+    },
+    {
+      "slide": 29,
+      "text": "Deciphering phenotypic heterogeneity and function in bacterial multicellularity",
+      "size": 20.0
+    },
+    {
+      "slide": 30,
+      "text": "Single-cell bacterial flow cytometry as a central technology ",
+      "size": 20.0
+    },
+    {
+      "slide": 31,
+      "text": "Single-cell bacterial flow cytometry as a central technology ",
+      "size": 20.0
+    },
+    {
+      "slide": 32,
+      "text": "How can we compare these cytograms across different locations? ",
+      "size": 20.0
+    },
+    {
+      "slide": 33,
+      "text": "How can we integrate unpaired bacterial single cell data?",
+      "size": 20.0
+    },
+    {
+      "slide": 34,
+      "text": "Statistical integration of unpaired bacterial single cell data with ",
+      "size": 20.0
+    },
+    {
+      "slide": 34,
+      "text": "biscot",
+      "size": 20.0
+    },
+    {
+      "slide": 36,
+      "text": "biscot can provide transport information to time-course flow cytometry data",
+      "size": 20.0
+    },
+    {
+      "slide": 37,
+      "text": "biscot can provide transport information to time-course flow cytometry data",
+      "size": 20.0
+    },
+    {
+      "slide": 38,
+      "text": "Transition estimations between expert annotated cell states",
+      "size": 20.0
+    },
+    {
+      "slide": 39,
+      "text": "Multimodal integration with biscot ",
+      "size": 20.0
+    },
+    {
+      "slide": 40,
+      "text": "GMM fitting of B. subtilis scRNA-seq data and flow cytometry data",
+      "size": 20.0
+    },
+    {
+      "slide": 41,
+      "text": "Alignment enables visualization of single genes: spoIVA",
+      "size": 20.0
+    },
+    {
+      "slide": 42,
+      "text": "Combining expert cell gate annotation with gene expression overlay",
+      "size": 20.0
+    },
+    {
+      "slide": 43,
+      "text": "Combining expert cell gate annotation with gene expression overlay",
+      "size": 20.0
+    },
+    {
+      "slide": 44,
+      "text": "New technologies require new microbial data analysis tools",
+      "size": 24.0
+    },
+    {
+      "slide": 45,
+      "text": "Lab automation allows large-scale bacterial chemical-genomics assays",
+      "size": 20.0
+    },
+    {
+      "slide": 46,
+      "text": "Lab automation helps decipher stress response in gut pathogens",
+      "size": 20.0
+    },
+    {
+      "slide": 47,
+      "text": "Large-scale chemical-genomics assays require automated analysis",
+      "size": 20.0
+    },
+    {
+      "slide": 48,
+      "text": "Measuring bacterial population growth over time",
+      "size": 20.0
+    },
+    {
+      "slide": 49,
+      "text": "Measuring bacterial population growth over time",
+      "size": 20.0
+    },
+    {
+      "slide": 50,
+      "text": "Measuring bacterial population growth over time",
+      "size": 20.0
+    },
+    {
+      "slide": 51,
+      "text": "Challenges for the statistical analysis of large-scale growth curve data",
+      "size": 20.0
+    },
+    {
+      "slide": 52,
+      "text": "Stress via chemical perturbations can alter bacterial growth curves",
+      "size": 20.0
+    },
+    {
+      "slide": 53,
+      "text": "Requirements for statistical analysis of large-scale growth curve data",
+      "size": 20.0
+    },
+    {
+      "slide": 54,
+      "text": "DGrowthR enables statistical analysis of growth curve data",
+      "size": 23.0
+    },
+    {
+      "slide": 55,
+      "text": "DGrowthR enables statistical analysis of growth curve data",
+      "size": 23.0
+    },
+    {
+      "slide": 56,
+      "text": "Large-scale chemical-genomics assays require automated analysis",
+      "size": 20.0
+    },
+    {
+      "slide": 57,
+      "text": "Exploratory data analysis of StressRegNet data",
+      "size": 20.0
+    },
+    {
+      "slide": 58,
+      "text": "Population-wide growth parameter estimates",
+      "size": 20.0
+    },
+    {
+      "slide": 59,
+      "text": "Valid statistical inference on growth curves - differential growth (DG) analysis",
+      "size": 20.0
+    },
+    {
+      "slide": 60,
+      "text": "Auranofin inhibits S. enterica growth",
+      "size": 20.0
+    },
+    {
+      "slide": 61,
+      "text": "Auranofin inhibits S. enterica growth",
+      "size": 20.0
+    },
+    {
+      "slide": 62,
+      "text": "Pimavanserin increases Campylobacter growth",
+      "size": 20.0
+    },
+    {
+      "slide": 63,
+      "text": "Pimavanserin increases Campylobacter growth",
+      "size": 20.0
+    },
+    {
+      "slide": 64,
+      "text": "Applying DGrowthR to a chemical genetics screen",
+      "size": 23.0
+    },
+    {
+      "slide": 65,
+      "text": "Applying DGrowthR to a chemical genetics screen",
+      "size": 23.0
+    },
+    {
+      "slide": 66,
+      "text": "Applying DGrowthR to a chemical genetics screen",
+      "size": 23.0
+    },
+    {
+      "slide": 67,
+      "text": "Applying DGrowthR to combinatorial drug treatments",
+      "size": 23.0
+    },
+    {
+      "slide": 68,
+      "text": "Applying DGrowthR to combinatorial drug treatments of E. coli",
+      "size": 23.0
+    },
+    {
+      "slide": 69,
+      "text": "Applying DGrowthR to combinatorial drug treatments of E. coli",
+      "size": 23.0
+    },
+    {
+      "slide": 70,
+      "text": "Combinatorial effect of Spectinomycin and Vanilin",
+      "size": 20.0
+    },
+    {
+      "slide": 71,
+      "text": "New technologies inspire new statistical data analysis tools",
+      "size": 24.0
+    },
+    {
+      "slide": 72,
+      "text": "Software and method development ",
+      "size": 26.0
+    },
+    {
+      "slide": 73,
+      "text": "Colleagues and collaborators",
+      "size": 21.0
+    },
+    {
+      "slide": 74,
+      "text": "Colleagues and collaborators",
+      "size": 21.0
+    },
+    {
+      "slide": 75,
+      "text": "Funding agencies",
+      "size": 21.0
+    },
+    {
+      "slide": 77,
+      "text": "Appendix",
+      "size": 26.0
+    },
+    {
+      "slide": 78,
+      "text": "MolE for antimicrobial discovery",
+      "size": 26.0
+    },
+    {
+      "slide": 79,
+      "text": "MolE for antimicrobial discovery",
+      "size": 26.0
+    },
+    {
+      "slide": 80,
+      "text": "MolE learns meaningful molecular embeddings",
+      "size": 26.0
+    },
+    {
+      "slide": 81,
+      "text": "MolE + fine-tuning enables antimicrobial potential scores",
+      "size": 26.0
+    },
+    {
+      "slide": 82,
+      "text": "MolE-XGBoost enables candidate compound ranking ",
+      "size": 26.0
+    },
+    {
+      "slide": 83,
+      "text": "Experimental validation of candidate compounds",
+      "size": 26.0
+    }
+  ],
+  "changes": [
+    {
+      "slide": 7,
+      "text": "Single cell technology is transforming human biology",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 8,
+      "text": "Single cell technology is transforming human biology",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 9,
+      "text": "Microbial single-cell technology is coming of age…",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 10,
+      "text": "Two other single-cell RNA-seq protocols",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 11,
+      "text": "Established protocols available for eukaryotic scRNA-seq",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 12,
+      "text": "Workflow overview",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 13,
+      "text": "Current workflow for eukaryotic scRNA-Seq analysis",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 14,
+      "text": "Current workflow for eukaryotic scRNA-Seq analysis",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 15,
+      "text": "Current workflow for eukaryotic scRNA-Seq analysis",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 16,
+      "text": "Testing cell-type compositional differences",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 17,
+      "text": "Back to bacteria…",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 18,
+      "text": "Bacterial scRNA-seq data analysis workflow",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#41914a"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 19,
+      "text": "BacSC analyzes diverse single cell data",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#41914a"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 20,
+      "text": "Bacterial scRNA-seq characteristics",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#41914a"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 21,
+      "text": "Bacterial scRNA-seq characteristics",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#41914a"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 22,
+      "text": "BacSC introduces new statistical concepts to single cell analysis",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#41914a"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 23,
+      "text": "Statistically valid inference of differential genes and  cell types",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 34,
+      "text": "biscot",
+      "before": {
+        "family": "Helvetica",
+        "weight": "700",
+        "style": "normal",
+        "fill": "#0a5416"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 73,
+      "text": "Colleagues and collaborators",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 74,
+      "text": "Colleagues and collaborators",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    },
+    {
+      "slide": 75,
+      "text": "Funding agencies",
+      "before": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#000000"
+      },
+      "after": {
+        "family": "Helvetica",
+        "weight": "300",
+        "style": "normal",
+        "fill": "#0a5416"
+      }
+    }
+  ]
+}

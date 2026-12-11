@@ -1,0 +1,146 @@
+[
+  {
+    "file": "spatial-ntekas-healthy.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      60,
+      615,
+      268,
+      858
+    ],
+    "render_scale": 3
+  },
+  {
+    "file": "spatial-ntekas-tumor.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      275,
+      615,
+      508,
+      858
+    ],
+    "render_scale": 3
+  },
+  {
+    "file": "spatial-ntekas-boundary.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      60,
+      913,
+      257,
+      1056
+    ],
+    "render_scale": 5
+  },
+  {
+    "file": "spatial-model-trend.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      545,
+      455,
+      1287,
+      705
+    ],
+    "render_scale": 2.5
+  },
+  {
+    "file": "spatial-model-pairs.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      545,
+      715,
+      1287,
+      905
+    ],
+    "render_scale": 2.5
+  },
+  {
+    "file": "spatial-model-fit.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      1302,
+      455,
+      1625,
+      905
+    ],
+    "render_scale": 2.5
+  },
+  {
+    "file": "spatial-latent-zones.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      60,
+      1200,
+      208,
+      1412
+    ],
+    "render_scale": 4
+  },
+  {
+    "file": "spatial-trend-types.png",
+    "source": "papers/NeuRIPS26_Poster.pdf",
+    "page": 1,
+    "bbox_points": [
+      60,
+      1462,
+      375,
+      1865
+    ],
+    "render_scale": 3
+  },
+  {
+    "file": "spatial-reference-curves.png",
+    "source": "papers/A Generative Latent Neural Spatial Point Process Model for Host\u2013Microbe Spatial Transcriptomics Data_ml4spatialbio2026.pdf",
+    "page": 4,
+    "bbox_points": [
+      108,
+      73,
+      253,
+      120
+    ],
+    "render_scale": 6
+  },
+  {
+    "file": "spatial-lactobacillus-curves.png",
+    "source": "papers/A Generative Latent Neural Spatial Point Process Model for Host\u2013Microbe Spatial Transcriptomics Data_ml4spatialbio2026.pdf",
+    "page": 4,
+    "bbox_points": [
+      108,
+      132,
+      253,
+      178
+    ],
+    "render_scale": 6
+  },
+  {
+    "file": "spatial-reference-strength.png",
+    "source": "papers/A Generative Latent Neural Spatial Point Process Model for Host\u2013Microbe Spatial Transcriptomics Data_ml4spatialbio2026.pdf",
+    "page": 4,
+    "bbox_points": [
+      255,
+      72,
+      372,
+      179
+    ],
+    "render_scale": 6
+  },
+  {
+    "file": "spatial-difference-strength.png",
+    "source": "papers/A Generative Latent Neural Spatial Point Process Model for Host\u2013Microbe Spatial Transcriptomics Data_ml4spatialbio2026.pdf",
+    "page": 4,
+    "bbox_points": [
+      380,
+      72,
+      512,
+      179
+    ],
+    "render_scale": 6
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "name": "logistic-normal",
+    "parameters": {
+      "mu": [
+        0.6,
+        -0.7
+      ],
+      "Sigma": [
+        [
+          1.1,
+          0.65
+        ],
+        [
+          0.65,
+          0.9
+        ]
+      ]
+    },
+    "display": "Illustrative normalized density, separately peak-scaled for each panel; not fitted data",
+    "grid": 90,
+    "quadrature": "centroid grid in first two simplex coordinates"
+  },
+  {
+    "name": "dirichlet",
+    "parameters": {
+      "alpha": [
+        3,
+        5,
+        7
+      ]
+    },
+    "display": "Illustrative normalized density, separately peak-scaled for each panel; not fitted data",
+    "grid": 90,
+    "quadrature": "centroid grid in first two simplex coordinates"
+  },
+  {
+    "name": "aitchison",
+    "parameters": {
+      "K": [
+        [
+          2.0,
+          -1.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          2.0,
+          -1.0
+        ],
+        [
+          -1.0,
+          -1.0,
+          2.0
+        ]
+      ],
+      "eta": [
+        0.5,
+        2,
+        4
+      ]
+    },
+    "display": "Illustrative normalized density, separately peak-scaled for each panel; not fitted data",
+    "grid": 90,
+    "quadrature": "centroid grid in first two simplex coordinates"
+  },
+  {
+    "name": "power",
+    "parameters": {
+      "a": 0.5,
+      "b": 0.5,
+      "K": [
+        [
+          -20.000000000000004,
+          10.0,
+          10.0
+        ],
+        [
+          10.0,
+          -20.000000000000004,
+          10.0
+        ],
+        [
+          10.0,
+          10.0,
+          -20.000000000000004
+        ]
+      ],
+      "eta": [
+        0,
+        0,
+        0
+      ]
+    },
+    "display": "Illustrative normalized density, separately peak-scaled for each panel; not fitted data",
+    "grid": 90,
+    "quadrature": "centroid grid in first two simplex coordinates"
+  }
+]

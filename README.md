@@ -66,3 +66,21 @@ reveal, backwards navigation and deep links. `render_review.cjs` uses Sharp
 to render the same native SVG objects for visual review. `compare_source.py`
 compares final states with Keynote's original rendered scenes. These helpers
 use local exports in `work/` and are not needed to serve the presentation.
+
+## Zurich development and PowerPoint delivery
+
+`python3 scripts/build_zurich_story.py` updates the local HTML deck and exports
+an editable PowerPoint automatically. `outputs/Zurich-DML3-PowerPoint.pptx` is
+the current offline copy; timestamped exports retain previous versions.
+Text remains editable, formulas become native Office equations, and reveals
+become appear/disappear animations. Original paper figures remain images.
+
+For figure or renderer changes made separately, run
+`python3 scripts/export_zurich_pptx.py`. Use `--check` to verify dependencies.
+Intermediate debugging may use `ZURICH_SKIP_PPTX=1`; completed changes require
+a fresh successful export. The conversion uses the bundled Codex presentation
+runtime, Chrome, and Pandoc. It does not publish anything.
+
+Publish the browser version and a downloadable PDF to the existing GitHub Pages
+site when explicitly requested. The editable PowerPoint and unpublished source
+papers remain local.

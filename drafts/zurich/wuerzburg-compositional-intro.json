@@ -1,0 +1,1322 @@
+[
+  {
+    "id": "",
+    "sourceId": "wuerzburg-original-intro-1",
+    "title": "16S rRNA microbiome survey data on population & planetary scale ",
+    "section": "Community modeling · 14 min",
+    "textures": {
+      "original": {
+        "width": 720,
+        "height": 540,
+        "artwork": {
+          "src": "figures/wuerzburg-cohort-1.webp",
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 540
+        },
+        "text": [
+          {
+            "text": "PCR amplify",
+            "x": 212.627,
+            "y": 234.701138,
+            "width": 71.97541999999999,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "16 rRNA gene",
+            "x": 208.658,
+            "y": 251.51013799999996,
+            "width": 79.90111800000003,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "sequencing",
+            "x": 216.879,
+            "y": 288.98413800000003,
+            "width": 64.53982700000003,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Group into ",
+            "x": 222.378,
+            "y": 325.013138,
+            "width": 66.486244,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "OTUs",
+            "x": 237.203,
+            "y": 341.822138,
+            "width": 33.38315199999997,
+            "size": 14.003000000000014,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Assign Taxonomy",
+            "x": 205.625,
+            "y": 364.102138,
+            "width": 103.31413400000002,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "OTUs: Operational Taxonomic Units: ",
+            "x": 195.534,
+            "y": 423.17613800000004,
+            "width": 215.89825400000007,
+            "size": 14.003,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "groups of similar taxa",
+            "x": 195.534,
+            "y": 439.98613800000004,
+            "width": 124.68271200000004,
+            "size": 14.003,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Community",
+            "x": 37.191,
+            "y": 123.17100000000002,
+            "width": 88.146,
+            "size": 18.0,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Community Sampling",
+            "x": 203.074,
+            "y": 159.17100000000002,
+            "width": 161.44200000000006,
+            "size": 18.0,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "16S rRNA microbiome survey data on population & planetary scale ",
+            "x": 13.493,
+            "y": 54.10486200000004,
+            "width": 607.5131459999999,
+            "size": 21.997000000000014,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          }
+        ]
+      }
+    },
+    "states": [
+      {
+        "objects": [
+          {
+            "texture": "original",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      }
+    ],
+    "notes": "Original Würzburg slide restored from the source PowerPoint, including cohort photographs and diagrams. Text extracted as editable native text; artwork rendered from original embedded resources. Original source slide 8.",
+    "review": {
+      "status": "keep",
+      "reason": "User requested original sequencing/cohort/KORA introduction.",
+      "previousPosition": null
+    }
+  },
+  {
+    "id": "",
+    "sourceId": "wuerzburg-original-intro-2",
+    "title": "16S rRNA microbiome survey data on population & planetary scale ",
+    "section": "Community modeling · 14 min",
+    "textures": {
+      "original": {
+        "width": 720,
+        "height": 540,
+        "artwork": {
+          "src": "figures/wuerzburg-cohort-2.webp",
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 540
+        },
+        "text": [
+          {
+            "text": "16S rRNA microbiome survey data on population & planetary scale ",
+            "x": 13.493,
+            "y": 44.66586200000002,
+            "width": 607.5131459999999,
+            "size": 21.997000000000014,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          },
+          {
+            "text": "Tara data",
+            "x": 138.246,
+            "y": 89.276598,
+            "width": 76.40963400000001,
+            "size": 20.013000000000034,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          },
+          {
+            "text": "MetaCardis cohort",
+            "x": 471.77,
+            "y": 353.181598,
+            "width": 152.25890400000003,
+            "size": 20.013000000000005,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          },
+          {
+            "text": "KORA cohort",
+            "x": 121.861,
+            "y": 350.00759800000003,
+            "width": 110.23160400000002,
+            "size": 20.013000000000005,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          },
+          {
+            "text": "MetaIBS",
+            "x": 510,
+            "y": 105,
+            "width": 0,
+            "size": 20,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          }
+        ]
+      }
+    },
+    "states": [
+      {
+        "objects": [
+          {
+            "texture": "original",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      }
+    ],
+    "notes": "Original Würzburg slide restored from the source PowerPoint, including cohort photographs and diagrams. Text extracted as editable native text; artwork rendered from original embedded resources. Original source slide 7.",
+    "review": {
+      "status": "keep",
+      "reason": "User requested original sequencing/cohort/KORA introduction.",
+      "previousPosition": null
+    }
+  },
+  {
+    "id": "",
+    "sourceId": "wuerzburg-original-intro-3",
+    "title": "16S rRNA microbiome survey data - KORA example",
+    "section": "Community modeling · 14 min",
+    "textures": {
+      "original": {
+        "width": 720,
+        "height": 540,
+        "artwork": {
+          "src": "figures/wuerzburg-cohort-3.webp",
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 540
+        },
+        "text": [
+          {
+            "text": "16S rRNA microbiome survey data - KORA example",
+            "x": 14.202,
+            "y": 53.49472399999998,
+            "width": 550.8908420000002,
+            "size": 25.99399999999997,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          },
+          {
+            "text": "PCR amplify",
+            "x": 214.696,
+            "y": 179.31213799999998,
+            "width": 71.97542000000001,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "16 rRNA gene",
+            "x": 210.728,
+            "y": 196.12113799999995,
+            "width": 79.901118,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "sequencing",
+            "x": 218.948,
+            "y": 233.227138,
+            "width": 64.53982700000003,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Group into ",
+            "x": 224.476,
+            "y": 268.972138,
+            "width": 66.486244,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "OTUs/ASVs",
+            "x": 221.726,
+            "y": 285.78113799999994,
+            "width": 68.488673,
+            "size": 14.003000000000014,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Assign Taxonomy",
+            "x": 207.666,
+            "y": 307.80613800000003,
+            "width": 103.31413400000002,
+            "size": 14.002999999999986,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Community Sampling",
+            "x": 203.074,
+            "y": 99.162,
+            "width": 161.44200000000006,
+            "size": 18.0,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Composition",
+            "x": 408.246,
+            "y": 279.78627600000004,
+            "width": 52.42143400000003,
+            "size": 10.006000000000029,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Original count data (from KORA)",
+            "x": 522.964,
+            "y": 285.710276,
+            "width": 135.30113199999994,
+            "size": 10.006000000000029,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "X",
+            "x": 556.923,
+            "y": 394.34277000000003,
+            "width": 21.743704999999977,
+            "size": 32.995000000000005,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "sample size n",
+            "x": 538.214,
+            "y": 499.103276,
+            "width": 54.17248399999994,
+            "size": 10.006,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "f",
+            "x": 467.258476,
+            "y": 427.6396292,
+            "width": 10.006000000000029,
+            "size": 3.091853999999998,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "e",
+            "x": 467.258476,
+            "y": 424.3044648,
+            "width": 10.006000000000029,
+            "size": 4.462676000000002,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "a",
+            "x": 467.258476,
+            "y": 419.7774528,
+            "width": 10.006000000000029,
+            "size": 4.562736000000001,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "t",
+            "x": 467.258476,
+            "y": 415.523622,
+            "width": 10.006000000000029,
+            "size": 3.1518899999999945,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "u",
+            "x": 467.258476,
+            "y": 411.947364,
+            "width": 10.006000000000029,
+            "size": 5.303180000000012,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "r",
+            "x": 467.258476,
+            "y": 406.9645548,
+            "width": 10.006000000000029,
+            "size": 3.712225999999987,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "e",
+            "x": 467.258476,
+            "y": 403.1864648,
+            "width": 10.006000000000029,
+            "size": 4.462675999999988,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": " ",
+            "x": 467.258476,
+            "y": 399.1277,
+            "width": 10.006000000000029,
+            "size": 2.501499999999993,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "d",
+            "x": 467.258476,
+            "y": 396.123394,
+            "width": 10.006000000000029,
+            "size": 5.053030000000007,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "i",
+            "x": 467.258476,
+            "y": 391.57667599999996,
+            "width": 10.006000000000029,
+            "size": 2.7016199999999913,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "m",
+            "x": 467.258476,
+            "y": 387.8450532,
+            "width": 10.006000000000029,
+            "size": 7.894734,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "e",
+            "x": 467.258476,
+            "y": 380.6504648,
+            "width": 10.006000000000029,
+            "size": 4.462675999999988,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "n",
+            "x": 467.258476,
+            "y": 376.01035079999997,
+            "width": 10.006000000000029,
+            "size": 5.413245999999987,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "s",
+            "x": 467.258476,
+            "y": 370.9285332,
+            "width": 10.006000000000029,
+            "size": 3.8923340000000053,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "i",
+            "x": 467.258476,
+            "y": 367.283676,
+            "width": 10.006000000000029,
+            "size": 2.7016199999999913,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "o",
+            "x": 467.258476,
+            "y": 364.12439639999997,
+            "width": 10.006000000000029,
+            "size": 5.033017999999998,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "n",
+            "x": 467.258476,
+            "y": 359.00235080000004,
+            "width": 10.006000000000029,
+            "size": 5.413245999999987,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": " ",
+            "x": 467.258476,
+            "y": 354.19870000000003,
+            "width": 10.006000000000029,
+            "size": 2.501499999999993,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "p",
+            "x": 467.258476,
+            "y": 351.16837840000005,
+            "width": 10.006000000000029,
+            "size": 5.183108000000004,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          }
+        ]
+      }
+    },
+    "states": [
+      {
+        "objects": [
+          {
+            "texture": "original",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      }
+    ],
+    "notes": "Original Würzburg slide restored from the source PowerPoint, including cohort photographs and diagrams. Text extracted as editable native text; artwork rendered from original embedded resources. Original source slide 10.",
+    "review": {
+      "status": "keep",
+      "reason": "User requested original sequencing/cohort/KORA introduction.",
+      "previousPosition": null
+    }
+  },
+  {
+    "id": "",
+    "sourceId": "wuerzburg-original-intro-4",
+    "title": "Properties of 16S rRNA microbiome survey data",
+    "section": "Community modeling · 14 min",
+    "textures": {
+      "original": {
+        "width": 720,
+        "height": 540,
+        "artwork": {
+          "src": "figures/wuerzburg-cohort-4.webp",
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 540
+        },
+        "text": [
+          {
+            "text": "Properties of 16S rRNA microbiome survey data",
+            "x": 14.202,
+            "y": 53.49472399999998,
+            "width": 509.0145080000002,
+            "size": 25.99399999999997,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          },
+          {
+            "text": "p",
+            "x": 692.079,
+            "y": 290.336072,
+            "width": 10.187791999999945,
+            "size": 17.00799999999998,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "n",
+            "x": 545.216,
+            "y": 100.95307199999999,
+            "width": 10.595984000000044,
+            "size": 17.008000000000038,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "log(counts)",
+            "x": 652.819,
+            "y": 93.66327599999997,
+            "width": 45.40722799999992,
+            "size": 10.006000000000029,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Family level count data",
+            "x": 475.795,
+            "y": 86.29327600000002,
+            "width": 94.45664000000005,
+            "size": 10.006000000000029,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          }
+        ]
+      },
+      "restored-bullets": {
+        "width": 720,
+        "height": 540,
+        "artwork": null,
+        "text": [
+          {
+            "text": "•",
+            "x": 12,
+            "y": 125,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Often cross-sectional data",
+            "x": 35,
+            "y": 125,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "•",
+            "x": 12,
+            "y": 175,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Noisy with uncertain error",
+            "x": 35,
+            "y": 175,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "distributions",
+            "x": 35,
+            "y": 197,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "•",
+            "x": 12,
+            "y": 240,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Number of samples n ≪ p (number",
+            "x": 35,
+            "y": 240,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "of predictors, e.g. OTUs, ASVs,",
+            "x": 35,
+            "y": 262,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "…)",
+            "x": 35,
+            "y": 284,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "•",
+            "x": 12,
+            "y": 320,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Outliers present in the data",
+            "x": 35,
+            "y": 320,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "•",
+            "x": 12,
+            "y": 380,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#65b32e",
+            "angle": 0
+          },
+          {
+            "text": "Compositionality and zero",
+            "x": 35,
+            "y": 380,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#65b32e",
+            "angle": 0
+          },
+          {
+            "text": "inflation",
+            "x": 35,
+            "y": 402,
+            "width": 0,
+            "size": 17,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#65b32e",
+            "angle": 0
+          }
+        ]
+      }
+    },
+    "states": [
+      {
+        "objects": [
+          {
+            "texture": "original",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "restored-bullets",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      }
+    ],
+    "notes": "Original Würzburg slide restored from the source PowerPoint, including cohort photographs and diagrams. Text extracted as editable native text; artwork rendered from original embedded resources. Original source slide 12. Restored the five original source-slide12 bullets as editable text. Missing PDF CID glyphs previously caused whole lines to be discarded. Restored the five original source-slide12 bullets as editable text. Missing PDF CID glyphs previously caused whole lines to be discarded. Restored the five original source-slide12 bullets as editable text. Missing PDF CID glyphs previously caused whole lines to be discarded.",
+    "review": {
+      "status": "keep",
+      "reason": "User requested original sequencing/cohort/KORA introduction.",
+      "previousPosition": null
+    }
+  },
+  {
+    "id": "",
+    "sourceId": "wuerzburg-original-intro-5",
+    "title": "16S rRNA microbiome survey data are hierarchical",
+    "section": "Community modeling · 14 min",
+    "textures": {
+      "original": {
+        "width": 720,
+        "height": 540,
+        "artwork": {
+          "src": "figures/wuerzburg-cohort-5.webp",
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 540
+        },
+        "text": [
+          {
+            "text": "16S rRNA microbiome survey data are hierarchical",
+            "x": 14.202,
+            "y": 53.49472399999998,
+            "width": 538.1537820000002,
+            "size": 25.99399999999997,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          },
+          {
+            "text": "Phylum level count data",
+            "x": 68.91,
+            "y": 312.753276,
+            "width": 98.51907600000001,
+            "size": 10.006,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "…",
+            "x": 656.334,
+            "y": 284.78377000000006,
+            "width": 24.680259999999976,
+            "size": 32.994999999999976,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "Family level count data",
+            "x": 390.501,
+            "y": 80.62427599999998,
+            "width": 94.45664,
+            "size": 10.006000000000029,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          },
+          {
+            "text": "log(counts)",
+            "x": 569.452,
+            "y": 88.13627599999998,
+            "width": 45.40722799999992,
+            "size": 10.006000000000029,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#000000",
+            "angle": 0
+          }
+        ]
+      }
+    },
+    "states": [
+      {
+        "objects": [
+          {
+            "texture": "original",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      }
+    ],
+    "notes": "Original Würzburg slide restored from the source PowerPoint, including cohort photographs and diagrams. Text extracted as editable native text; artwork rendered from original embedded resources. Original source slide 11.",
+    "review": {
+      "status": "keep",
+      "reason": "User requested original sequencing/cohort/KORA introduction.",
+      "previousPosition": null
+    }
+  },
+  {
+    "id": "",
+    "sourceId": "wuerzburg-original-intro-6",
+    "title": "16S rRNA microbiome survey data are compositional",
+    "section": "Community modeling · 14 min",
+    "textures": {
+      "title": {
+        "width": 720,
+        "height": 540,
+        "artwork": null,
+        "text": [
+          {
+            "text": "16S rRNA microbiome survey data are compositional",
+            "x": 14.202,
+            "y": 53.49472399999998,
+            "width": 562.3282020000001,
+            "size": 25.99399999999997,
+            "family": "Helvetica",
+            "weight": "300",
+            "style": "normal",
+            "fill": "#0a5416",
+            "angle": 0
+          }
+        ]
+      },
+      "header": {
+        "width": 720,
+        "height": 40,
+        "artwork": {
+          "src": "figures/composition-source-header.png",
+          "x": 0,
+          "y": 0,
+          "width": 720,
+          "height": 40
+        },
+        "text": []
+      },
+      "arrows": {
+        "width": 528,
+        "height": 240,
+        "artwork": {
+          "src": "figures/composition-trajectory-arrows.png",
+          "x": 0,
+          "y": 0,
+          "width": 528,
+          "height": 240
+        },
+        "text": []
+      },
+      "relative": {
+        "width": 530,
+        "height": 490,
+        "artwork": {
+          "src": "figures/composition-trajectory-relative.png",
+          "x": 0,
+          "y": 0,
+          "width": 530,
+          "height": 490
+        },
+        "text": []
+      },
+      "right": {
+        "width": 470,
+        "height": 550,
+        "artwork": {
+          "src": "figures/composition-trajectory-right.png",
+          "x": 0,
+          "y": 0,
+          "width": 470,
+          "height": 550
+        },
+        "text": []
+      },
+      "left": {
+        "width": 460,
+        "height": 550,
+        "artwork": {
+          "src": "figures/composition-trajectory-left.png",
+          "x": 0,
+          "y": 0,
+          "width": 460,
+          "height": 550
+        },
+        "text": []
+      }
+    },
+    "states": [
+      {
+        "objects": [
+          {
+            "texture": "header",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 40,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "title",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "arrows",
+            "x": 228.95999999999998,
+            "y": 202.06378129303343,
+            "width": 253.44,
+            "height": 96.61548674128738,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "relative",
+            "x": 225.6,
+            "y": 308.74338123653826,
+            "width": 254.39999999999998,
+            "height": 197.25661876346174,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "objects": [
+          {
+            "texture": "header",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 40,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "title",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "arrows",
+            "x": 228.95999999999998,
+            "y": 202.06378129303343,
+            "width": 253.44,
+            "height": 96.61548674128738,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "relative",
+            "x": 225.6,
+            "y": 308.74338123653826,
+            "width": 254.39999999999998,
+            "height": 197.25661876346174,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "right",
+            "x": 482.4,
+            "y": 161.8073284841637,
+            "width": 225.6,
+            "height": 221.41049044878358,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      },
+      {
+        "objects": [
+          {
+            "texture": "header",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 40,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "title",
+            "x": 0,
+            "y": 0,
+            "width": 720,
+            "height": 540,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "arrows",
+            "x": 228.95999999999998,
+            "y": 202.06378129303343,
+            "width": 253.44,
+            "height": 96.61548674128738,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "relative",
+            "x": 225.6,
+            "y": 308.74338123653826,
+            "width": 254.39999999999998,
+            "height": 197.25661876346174,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "right",
+            "x": 482.4,
+            "y": 161.8073284841637,
+            "width": 225.6,
+            "height": 221.41049044878358,
+            "visible": true,
+            "opacity": 1
+          },
+          {
+            "texture": "left",
+            "x": 0.0,
+            "y": 161.8073284841637,
+            "width": 220.79999999999998,
+            "height": 221.41049044878358,
+            "visible": true,
+            "opacity": 1
+          }
+        ]
+      }
+    ],
+    "notes": "Original Würzburg slide restored from the source PowerPoint, including cohort photographs and diagrams. Text extracted as editable native text; artwork rendered from original embedded resources. Original source slide 13. Recovered original image25 from source PowerPoint slide13. Initial relative-abundance panel; reveal right absolute-abundance trajectory, then left, following source animation targets285 then284. Source network cartoons remain omitted as in the authored covered view; no overpaint masks are used. Recovered original image25 from source PowerPoint slide13. Initial relative-abundance panel; reveal right absolute-abundance trajectory, then left, following source animation targets285 then284. Source network cartoons remain omitted as in the authored covered view; no overpaint masks are used. Recovered original image25 from source PowerPoint slide13. Initial relative-abundance panel; reveal right absolute-abundance trajectory, then left, following source animation targets285 then284. Source network cartoons remain omitted as in the authored covered view; no overpaint masks are used.",
+    "review": {
+      "status": "keep",
+      "reason": "User requested original sequencing/cohort/KORA introduction.",
+      "previousPosition": null
+    }
+  }
+]

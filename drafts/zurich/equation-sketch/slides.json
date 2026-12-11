@@ -1,0 +1,284 @@
+[
+  {
+    "title": "Playing in microbiology’s backyard",
+    "subtitle": "Statistical methods and workflows for microbial data science across scales",
+    "builds": [
+      "Christian L. Müller<br>DM³L · University of Zurich<br>10 December 2026"
+    ],
+    "notes": "Opening: biological questions and measurements generate the mathematical problems."
+  },
+  {
+    "title": "Microbial data → mathematical problems",
+    "subtitle": "Across scales, the experimental process matters",
+    "builds": [
+      "Community composition → scale invariance, sparsity, hierarchical aggregation",
+      "Growth and stress responses → noisy functions, calibration, statistical contrasts",
+      "Spatial organization → geometry, heterogeneity, interaction"
+    ],
+    "notes": "Narrative from the supplied abstract. Each example should start with the biological question, then the measurement, then the mathematical problem and tool."
+  },
+  {
+    "title": "Predicting an outcome from compositional data",
+    "subtitle": "Relative measurements → scale invariance",
+    "builds": [
+      "\\[x_{ij}=\\frac{a_{ij}}{\\sum_{k=1}^p a_{ik}},\\qquad a_{ij}>0.\\]",
+      "\\[\\log x_{ij}=\\log a_{ij}-\\log\\!\\left(\\sum_k a_{ik}\\right).\\]",
+      "\\[\\sum_j\\beta_j\\log x_{ij}=\\sum_j\\beta_j\\log a_{ij}\\quad\\text{when }\\sum_j\\beta_j=0.\\]"
+    ],
+    "notes": "Expository derivation: positive abundances, no zero handling implied. Reuses the existing MEIN-Bio motivation. Aitchison and Bacon-Shone (1984)."
+  },
+  {
+    "title": "Sparse log-contrast regression",
+    "subtitle": "The constraint is part of the model",
+    "builds": [
+      "\\[y_i=\\beta_0+z_i^\\top\\beta+\\varepsilon_i,\\qquad z_{ij}=\\log x_{ij}.\\]",
+      "\\[\\min_{\\beta_0,\\beta}\\frac1{2n}\\|y-\\beta_0\\mathbf1-Z\\beta\\|_2^2+\\lambda\\|\\beta\\|_1\\quad\\text{s.t. }\\mathbf1^\\top\\beta=0.\\]",
+      "\\[\\beta^\\top\\log x=\\sum_{j=1}^{p-1}\\beta_j\\log\\frac{x_j}{x_p}.\\]"
+    ],
+    "notes": "Intercept unpenalized; displayed normalization is pedagogical, not the package default. Last line eliminates beta_p. c-lasso, Simpson et al. (2021)."
+  },
+  {
+    "title": "c-lasso: coefficients and scale",
+    "subtitle": "Perspective losses give a joint convex formulation",
+    "builds": [
+      "\\[\\min_{\\beta,\\sigma>0}\\frac{\\|y-Z\\beta\\|_2^2}{2n\\sigma}+\\frac\\sigma2+\\lambda\\|\\beta\\|_1\\quad\\text{s.t. }C\\beta=0.\\]",
+      "\\[\\widehat\\sigma(\\beta)=\\frac{\\|y-Z\\beta\\|_2}{\\sqrt n}\\quad (y\\ne Z\\beta).\\]",
+      "\\[\\min_{\\beta:\\,C\\beta=0}\\frac{\\|y-Z\\beta\\|_2}{\\sqrt n}+\\lambda\\|\\beta\\|_1.\\]"
+    ],
+    "notes": "Profiling derivation for nonzero residual and the displayed normalization; zero residual requires closed perspective at sigma=0 or infimum interpretation. Combettes and Müller (2020); Simpson et al. (2021). Intercept omitted for space."
+  },
+  {
+    "title": "Tree-aggregated predictive modelling (trac)",
+    "subtitle": "Fixed-level aggregation → data-driven aggregation",
+    "builds": [
+      "<svg viewBox=\"0 0 2006 460\" style=\"width:100%;height:280px\" aria-label=\"Original trac figure: fixed aggregation at genus level versus different levels along different branches\"><image href=\"figures/trac-paper-figure1.png\" width=\"2006\" height=\"1065\"/></svg>",
+      "<small>Predictive coefficients can be shared within subtrees—without choosing one taxonomic rank for the whole tree.</small>",
+      "<small>Bien, Yan, Simpson & Müller (2021), <i>Scientific Reports</i>, Figure 1A–B.</small>"
+    ],
+    "notes": "Original publisher image https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-021-93645-3/MediaObjects/41598_2021_93645_Fig1_HTML.png . Viewport selects panels A–B; no scientific artwork recreated. Table C excluded. Original figure has raster scientific labels; title/caption editable. Before final release reconstruct artwork source if needed; retain original leaf labels."
+  },
+  {
+    "title": "Tree-aggregated predictive modelling (trac)",
+    "subtitle": "Encode the tree, then construct the predictors",
+    "builds": [
+      "\\[A_{jk}=\\mathbf1\\{j\\in D_k\\},\\qquad n_k=|D_k|,\\qquad M=A\\,\\operatorname{diag}(n_k^{-1}).\\]",
+      "\\[g_k(x)=\\left(\\prod_{j\\in D_k}x_j\\right)^{1/n_k},\\quad\\log g_k(x)=\\sum_jM_{jk}\\log x_j.\\]",
+      "\\[\\beta=M\\gamma,\\qquad Z\\beta=(ZM)\\gamma.\\]"
+    ],
+    "notes": "Normalized membership convention; aggregation is geometric in this equation, not arithmetic count pooling. Bien et al. (2021)."
+  },
+  {
+    "title": "Tree-aggregated predictive modelling (trac)",
+    "subtitle": "The tree encoding enters the sparse objective",
+    "builds": [
+      "\\[\\min_{\\gamma}\\frac1{2n}\\|y-ZM\\gamma\\|_2^2+\\lambda\\sum_k\\frac{w_k}{n_k}|\\gamma_k|\\quad\\text{s.t. }\\mathbf1^\\top M\\gamma=0.\\]",
+      "\\[\\mathbf1^\\top M=\\mathbf1^\\top,\\qquad\\mathbf1^\\top\\gamma=0.\\]",
+      "Fixed-level aggregation → data-driven aggregation → return to the microbial prediction task."
+    ],
+    "notes": "Normalized form equivalent to unnormalized descendant matrix A and node coefficients gamma_k/n_k. Follow local source convention for w. Node coefficients can be nonunique. Bien et al. (2021)."
+  },
+  {
+    "title": "From statistical methods to reproducible workflows",
+    "subtitle": "q2-classo and q2-gglasso in QIIME 2",
+    "builds": [
+      "<img src=\"figures/q2-workflow.png\" alt=\"QIIME 2 workflow extended by q2-classo and q2-gglasso\" style=\"width:100%;max-height:370px;object-fit:contain\">",
+      "<small>Vlasovets, Schaipp, Simpson, Bolyen, Caporaso & Müller (2026). Sparse regression, classification, and microbial network estimation in QIIME 2 with q2-classo and q2-gglasso.</small>"
+    ],
+    "notes": "Source: /Users/cmueller/Documents/ChatGPT/Atacama-q2-gglasso-q2-classo-tutorial/outputs/_Application_Note__High_dimensional_regression_and_network_inference_in_QIIME_2_with_q2_classo_and_q2_gglasso/02_manuscript_latest/figures/Figure1-cut.pdf; caption checked in main.tex. Place after trac, before interaction models/Viet/Hadamard. Main figure demonstrates translation to reproducible workflows. Figure lettering is preserved artwork; slide title and citation remain editable. Do not equate conditional associations with causal interactions."
+  },
+  {
+    "title": "ritme: jointly choose the representation and model",
+    "subtitle": "Anja Adamov · target-driven microbiome prediction",
+    "builds": [
+      "Taxonomic aggregation · feature selection · compositional transformation · metadata",
+      "\\[(\\widehat\\phi,\\widehat m,\\widehat\\eta)\\in\\arg\\min_{\\phi,m,\\eta}\\;\\widehat R_{\\rm CV}\\!\\left(m_\\eta\\circ\\phi\\right).\\]",
+      "<small>Adamov, Müller & Bokulich (2026). <a href=\"https://doi.org/10.1016/j.patter.2026.101731\">Target-driven optimization of feature representation and model selection for microbiome sequencing data with ritme.</a> <i>Patterns.</i></small>"
+    ],
+    "notes": "Single slide immediately after QIIME2, before Viet/Hadamard. Equation is expository CASH schematic, not verbatim paper notation. phi representation pipeline, m model family, eta hyperparameters; training-fold preprocessing must be kept within validation. Evaluate final selection on held-out data; do not optimize the test score. Primary preprint read via indexed full text DOI10.64898/2025.12.08.693045; current Patterns DOI from local ritme-news-2026.md provenance. Do not reuse the homepage graphic as a scientific figure: it is an AI-assisted stylistic redraw with illustrative plot marks. Original paper figure can be selected later."
+  },
+  {
+    "title": "Hadamard parametrization of sparsity",
+    "subtitle": "An ℓ₁ penalty admits a smooth lifted representation",
+    "builds": [
+      "\\[\\|\\beta\\|_1=\\min_{u\\odot v=\\beta}\\frac12\\bigl(\\|u\\|_2^2+\\|v\\|_2^2\\bigr).\\]",
+      "\\[\\min_{u,v}\\;\\mathcal L(y,Z(u\\odot v))+\\frac\\lambda2(\\|u\\|_2^2+\\|v\\|_2^2),\\quad C(u\\odot v)=0.\\]",
+      "What does the parametrization change computationally?"
+    ],
+    "notes": "Core algebraic identity only. Lifted problem is nonconvex. Add the precise recent Hadamard paper and its assumptions before adding convergence or performance claims. Local MATLAB benchmark uses a different factor-of-two penalty convention. Audience bridge: Koloskova; optimization in scientific learning."
+  },
+  {
+    "title": "DGrowthR: compare growth as a function",
+    "subtitle": "Replicate measurements share a latent trajectory",
+    "builds": [
+      "\\[y_{ri}=x(t_{ri})+\\varepsilon_{ri},\\qquad x\\sim\\mathcal{GP}(m,k),\\quad\\varepsilon_{ri}\\overset{\\mathrm{iid}}\\sim N(0,\\sigma_g^2).\\]",
+      "\\[\\Delta_j(t)=x_j(t)-x_0(t).\\]",
+      "From log(OD) trajectories to growth parameters and differential growth."
+    ],
+    "notes": "Model from DGrowthR-NEW/docs/appendix_gp_replicate_model.tex. Shared group trajectory, no replicate-specific random functions. Contrast is expository; add actual test statistic and calibration from the chosen analysis later. Audience bridge: Furrer, functional statistics and uncertainty."
+  },
+  {
+    "title": "DStressR: define the biological contrast",
+    "subtitle": "Separate total responses from reporter-relative responses",
+    "builds": [
+      "\\[y_i=L_i-\\alpha_{a_i}G_i,\\qquad y_i^\\star=\\mu_a+\\delta_{a,j_i}+x_i^\\top\\gamma_a+\\varepsilon_i.\\]",
+      "\\[\\Delta y_{aj}^{\\mathrm{tot}}=\\delta_{aj},\\qquad\\Delta y_{aj}^{\\mathrm{rel}}=\\Delta y_{aj}^{\\mathrm{tot}}-\\frac1{n_\\star}\\sum_{b\\in\\mathcal A_\\star}\\Delta y_{bj}^{\\mathrm{tot}}.\\]",
+      "Calibration, adjustment and the reference define what a response means."
+    ],
+    "notes": "Notation follows current DStressR manuscript.qmd: L and G are log fluorescence and log growth, a reporter, j perturbation, j=0 reference; y-star denotes the selected/calibrated response. Relative effects center across the tested reporter panel. Background calibration and covariates require a later data slide. Audience bridge: inference, dependence and measurement."
+  },
+  {
+    "title": "Single cell → biofilm → spatial transcriptomics",
+    "subtitle": "How do we quantify cellular heterogeneity and organization?",
+    "builds": [
+      "BacSC: transcriptional states from sparse single-cell counts.",
+      "biscot: compare and integrate cytometric and transcriptional distributions.",
+      "Spatial marked point processes: place cells and their marks in tissue context."
+    ],
+    "notes": "Section orientation. Biological progression agreed with Christian. Source across-scales slide leads this block. No implied one-to-one pairing of method with biological scale."
+  },
+  {
+    "title": "BacSC: dimensionality reduction via count splitting",
+    "subtitle": "Separate fitting from evaluating a representation",
+    "builds": [
+      "\\[X_{ij}\\sim\\operatorname{Poi}(\\lambda_{ij}),\\quad X^{\\rm tr}_{ij}\\mid X_{ij}\\sim\\operatorname{Bin}(X_{ij},\\rho),\\quad X^{\\rm te}_{ij}=X_{ij}-X^{\\rm tr}_{ij}.\\]",
+      "\\[X^{\\rm tr}_{ij}\\sim\\operatorname{Poi}(\\rho\\lambda_{ij}),\\quad X^{\\rm te}_{ij}\\sim\\operatorname{Poi}((1-\\rho)\\lambda_{ij}),\\quad X^{\\rm tr}_{ij}\\perp X^{\\rm te}_{ij}.\\]",
+      "<div class=\"placeholder\">Source figure: count matrix → training and test counts</div>"
+    ],
+    "notes": "Poisson illustration only; independence is marginal under fixed Poisson intensities, not conditional on total. BacSC also uses negative-binomial splitting and rho=1/2. Whole-data dispersion estimates reused in VST, so do not claim independent preprocessing. Ostner et al.2024, Methods."
+  },
+  {
+    "title": "BacSC: select the SVD dimension",
+    "subtitle": "Choose the rank by held-out reconstruction",
+    "builds": [
+      "\\[Y^{\\rm tr}=UDV^\\top,\\qquad\\widehat Y^{\\rm tr}_r=U_{:,1:r}D_{1:r,1:r}V_{:,1:r}^\\top.\\]",
+      "\\[L(r)=\\|Y^{\\rm te}-\\widehat Y^{\\rm tr}_r\\|_F^2,\\qquad\\widehat r\\in\\arg\\min_{r\\in\\{1,\\ldots,20\\}}L(r).\\]",
+      "<div class=\"placeholder\">Source figure: held-out reconstruction loss versus rank</div>"
+    ],
+    "notes": "Y denotes source variance-stabilized/scaled expression, X raw counts. Formula from BacSC Methods, dissertation extraction lines8923ff. Rank r avoids collision with mixture component k. No invented performance curve."
+  },
+  {
+    "title": "BacSC: avoid double-dipping in differential expression",
+    "subtitle": "Clustering and testing on the same data reuse information",
+    "builds": [
+      "\\[X\\ \\xrightarrow{\\ \\text{clustering}\\ }\\ \\widehat c=\\mathcal C(X)\\ \\xrightarrow{\\ \\text{same }X\\ }\\ \\text{gene-wise tests}.\\]",
+      "BacSC uses adapted ClusterDE: contrast evidence in the observed data with evidence in synthetic negative-control data.",
+      "<div class=\"placeholder\">Source figure: observed clusters and matched synthetic negative control</div>"
+    ],
+    "notes": "Separate from SVD rank selection. Null preserves fitted gene marginals and dependence without intrinsic cluster structure. Exact contrast/threshold formula pending source check. Do not assert unconditional FDR control. Ostner et al.2024, DE Methods."
+  },
+  {
+    "title": "biscot: Gaussian mixture modeling",
+    "subtitle": "Represent a cytogram as a distribution of cell states",
+    "builds": [
+      "The cytometrician loves cells.<br>The statistician loves Gaussian distributions.",
+      "\\[P=\\sum_{k=1}^K\\pi_k\\,\\mathcal N(\\mu_k,\\Sigma_k),\\qquad\\pi_k\\ge0,\\quad\\sum_k\\pi_k=1.\\]",
+      "<div class=\"placeholder\">DGFZ figure: cytogram → Gaussian components → fitted mixture</div>"
+    ],
+    "notes": "Reuse original DGFZ wording and progressive composition. Means mu_k in R^d, covariance Sigma_k positive definite or PSD with suitable handling. Components are statistical units; do not identify each with a cell type without validation."
+  },
+  {
+    "title": "biscot: compare Gaussian components",
+    "subtitle": "A closed-form transport cost for aligned Gaussian distributions",
+    "builds": [
+      "\\[P_k=\\mathcal N(\\mu_k,\\Sigma_k),\\qquad Q_\\ell=\\mathcal N(\\nu_\\ell,\\Lambda_\\ell).\\]",
+      "\\[C_{k\\ell}=W_2^2(P_k,Q_\\ell)=\\|\\mu_k-\\nu_\\ell\\|_2^2\\]",
+      "\\[\\phantom{C_{k\\ell}=}\\;+\\operatorname{tr}\\!\\left[\\Sigma_k+\\Lambda_\\ell-2(\\Sigma_k^{1/2}\\Lambda_\\ell\\Sigma_k^{1/2})^{1/2}\\right].\\]"
+    ],
+    "notes": "Equal-dimensional aligned components, finite second moments, covariance square roots PSD. Explain mean displacement and covariance change sequentially. This is Gaussian W2, not equality of unrestricted mixture W2 with component-level OT."
+  },
+  {
+    "title": "biscot: optimal transport between mixtures",
+    "subtitle": "Match component masses through an optimal coupling",
+    "builds": [
+      "\\[P=\\sum_k\\pi_kP_k,\\qquad Q=\\sum_\\ell\\omega_\\ell Q_\\ell.\\]",
+      "\\[\\min_{\\Gamma\\in\\mathbb R_+^{K\\times L}}\\sum_{k,\\ell}C_{k\\ell}\\Gamma_{k\\ell}\\quad\\text{s.t. }\\Gamma\\mathbf1_L=\\pi,\\quad\\Gamma^\\top\\mathbf1_K=\\omega.\\]",
+      "<div class=\"placeholder\">DGFZ figure: Gaussian components and transport plan</div>"
+    ],
+    "notes": "Component-restricted GMM transport, generally different from unrestricted W2 between mixtures. Unregularized exposition; entropic variant should be labeled separately if used in selected analysis. Explain weights and coupling dimensions."
+  },
+  {
+    "title": "biscot: integrate unpaired single-cell measurements",
+    "subtitle": "Flow cytometry ↔ bacterial scRNA-seq",
+    "builds": [
+      "<div class=\"placeholder\">DGFZ source panels: B. subtilis FCM and scRNA-seq</div>",
+      "Fit GMMs → align representations → transport component masses.",
+      "<div class=\"placeholder\">DGFZ source figure: joint aligned space</div>"
+    ],
+    "notes": "Use actual DGFZ sequence “biscot uses GMM-OT for integrating multimodal data” and “joint (aligned) space”. Alignment is required before equal-dimensional Gaussian costs; exact analysis pipeline pending original source figure extraction. Do not imply paired cells."
+  },
+  {
+    "title": "biscot: overlay gene expression onto phenotypic space",
+    "subtitle": "From transcriptional states to cytometric phenotypes",
+    "builds": [
+      "<div class=\"placeholder\">DGFZ source overlay: spoVID expression in the flow-cytometric space</div>",
+      "\\[\\widehat g_j(x_i^{\\rm FCM})=\\frac1{|N_i|}\\sum_{h\\in N_i}g_j(x_h^{\\rm RNA}).\\]",
+      "Expression is transferred from neighboring RNA cells after alignment."
+    ],
+    "notes": "Explanatory mean-based kNN transfer, consistent with local biscot imputation.py; verify selected analysis options. Inferred expression, not measured RNA in the flow cell. Use DGFZ spoVID panel and preserve scientific labels. Connect biofilm heterogeneity to spatial context on next source slide."
+  },
+  {
+    "title": "Spatial point processes: geometry and interaction",
+    "subtitle": "A spatial pattern is more than a table of cell counts",
+    "builds": [
+      "\\[\\log\\lambda^*(u,c\\mid X)=f_\\theta(u,c)+\\sum_{(v,m)\\in X}\\phi_\\theta((u,c),(v,m)).\\]",
+      "\\[\\ell_{\\mathrm{PL}}=\\sum_{(u,c)\\in X}\\log\\lambda^*(u,c\\mid X\\setminus\\{(u,c)\\})-\\sum_c\\int_{S_c}\\lambda^*(v,c\\mid X)\\,dv.\\]",
+      "Separate spatial heterogeneity, admissible tissue domains and interactions."
+    ],
+    "notes": "Generic marked pairwise model, symmetric interaction potential; set intensity to zero outside mark-specific support S_c. Local neural-spatial-point-processes document is an outline: no established performance or theorem claimed. Audience bridge: Furrer, Bovet, Wegner and Sbalzarini. Biological narrative explicitly requested: single cell → biofilm → spatial transcriptomics. Methods enter as BacSC → biscot → spatial marked point processes. Verify actual papers before adding method-specific formulas."
+  },
+  {
+    "title": "References",
+    "subtitle": "Target-driven feature and model selection",
+    "builds": [
+      "<small>Adamov, Müller & Bokulich (2026). <a href=\"https://doi.org/10.1016/j.patter.2026.101731\">Target-driven optimization of feature representation and model selection for microbiome sequencing data with ritme.</a> <i>Patterns.</i></small>"
+    ],
+    "notes": "Full authors: Anja Adamov, Christian L. Müller, Nicholas A. Bokulich. Patterns publication identifier recorded in local paper provenance."
+  },
+  {
+    "title": "References",
+    "subtitle": "Papers (1/2)",
+    "builds": [
+      "<small>Aitchison, J. &amp; Bacon-Shone, J. (1984). <a href=\"https://doi.org/10.1093/biomet/71.2.323\">Log contrast models for experiments with mixtures.</a> <i>Biometrika 71(2), 323–330.</i></small>",
+      "<small>Simpson, L., Combettes, P. L. &amp; Müller, C. L. (2021). <a href=\"https://doi.org/10.21105/joss.02844\">c-lasso — a Python package for constrained sparse and robust regression and classification.</a> <i>JOSS 6(57), 2844.</i></small>",
+      "<small>Combettes, P. L. &amp; Müller, C. L. (2020). <a href=\"https://doi.org/10.1214/19-EJS1662\">Perspective maximum likelihood-type estimation via proximal decomposition.</a> <i>Electronic Journal of Statistics 14(1), 207–238.</i></small>"
+    ],
+    "notes": "Bibliography follows MUDS author/year, linked title, venue format. Sources read at varying depth; inclusion alone is not substantive verification of all results."
+  },
+  {
+    "title": "References",
+    "subtitle": "Papers (2/2)",
+    "builds": [
+      "<small>Bien, J., Yan, X., Simpson, L. &amp; Müller, C. L. (2021). <a href=\"https://doi.org/10.1038/s41598-021-93645-3\">Tree-aggregated predictive modeling of microbiome data.</a> <i>Scientific Reports.</i></small>",
+      "<small>Kolb, C., Müller, C. L., Bischl, B. &amp; Rügamer, D. (2026). <a href=\"https://doi.org/10.1007/s10994-026-06997-0\">Smoothing the Edges: Smooth Optimization for Sparse Regularization using Hadamard Overparametrization.</a> <i>Machine Learning.</i></small>",
+      "<small>Feldl, M. et al. (2025). <a href=\"https://doi.org/10.1101/2025.03.25.645164\">Statistical end-to-end analysis of large-scale microbial growth data with DGrowthR.</a> <i>bioRxiv preprint.</i></small>"
+    ],
+    "notes": "Bibliography follows MUDS author/year, linked title, venue format. Sources read at varying depth; inclusion alone is not substantive verification of all results."
+  },
+  {
+    "title": "References",
+    "subtitle": "Bacterial single-cell analysis",
+    "builds": [
+      "<small>Ostner et al. (2024). <a href=\"https://doi.org/10.1101/2024.06.22.600071\">BacSC: A general workflow for bacterial single-cell RNA sequencing data analysis.</a> bioRxiv.</small>",
+      "<small>biscot: current local implementation and DGFZ source talk. Manuscript citation to confirm before release.</small>"
+    ],
+    "notes": "BacSC methods read in local dissertation; biscot original manuscript reference pending."
+  },
+  {
+    "title": "References",
+    "subtitle": "Working manuscripts and sources to complete",
+    "builds": [
+      "<small>Vlasovets, O., Schaipp, F., Simpson, L., Bolyen, E., Caporaso, J. G. &amp; Müller, C. L. (2026). Sparse regression, classification, and microbial network estimation in QIIME 2 with q2-classo and q2-gglasso. Current manuscript; publication status and identifier to verify.</small>",
+      "DStressR enables statistical analysis and inference of large-scale arrayed chemical genomics screens. Müller et al. Working manuscript; no public DOI identified."
+    ],
+    "notes": "Do not present incomplete records as published papers. Local DStressR manuscript and neural-spatial-point-processes outline consulted. This slide is author-facing draft status and must be completed before public release. BacSC/biscot and spatial references still pending."
+  },
+  {
+    "title": "Backup: environmental structure and microbial associations",
+    "subtitle": "Atacama: sparse, covariate-adjusted and latent models",
+    "builds": [
+      "<img src=\"figures/q2-atacama-networks.png\" alt=\"Four Atacama correlation and partial correlation matrices\" style=\"display:block;margin:auto;max-height:390px;max-width:100%\">",
+      "<small>Top-300 ASVs; common display restricted to 228 edge-active ASVs. Conditional association estimates depend on the modeled environmental structure.</small>"
+    ],
+    "notes": "Source: /Users/cmueller/Documents/ChatGPT/Atacama-q2-gglasso-q2-classo-tutorial/outputs/_Application_Note__High_dimensional_regression_and_network_inference_in_QIIME_2_with_q2_classo_and_q2_gglasso/03_supplement/figs/atacama_top300_gglasso_active_asv_networks.pdf; caption and surrounding text checked in supplementary.tex. ASV-only:408 edges; mixed:146 ASV-ASV edges with six measured covariates and deliberately low covariate penalty0.05; latent:376 sparse edges and two latent directions. Do not read edge-count reduction as proof of biological mediation. Backup, outside 45-minute core."
+  }
+]

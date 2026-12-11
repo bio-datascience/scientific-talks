@@ -1,0 +1,52 @@
+{
+  "source": "work/lifescience/source-export/LifeScienceSeminar2026.pptx",
+  "part": "ppt/media/image25.png",
+  "sourceSlide": 13,
+  "sourceSize": [
+    1475,
+    1115
+  ],
+  "crops": [
+    [
+      "arrows",
+      [
+        477,
+        360,
+        1005,
+        600
+      ]
+    ],
+    [
+      "relative",
+      [
+        470,
+        625,
+        1000,
+        1115
+      ]
+    ],
+    [
+      "right",
+      [
+        1005,
+        260,
+        1475,
+        810
+      ]
+    ],
+    [
+      "left",
+      [
+        0,
+        260,
+        460,
+        810
+      ]
+    ]
+  ],
+  "revealOrder": [
+    "relative",
+    "right",
+    "left"
+  ]
+}
