@@ -29,6 +29,7 @@ for name in ['slides.css','slides.js','math-arc.tex']:
 shutil.copyfile(SOURCE/'vendor/mathjax-tex-svg.js',DEST/'vendor/mathjax-tex-svg.js')
 (DEST/'deck.json').write_text(json.dumps(deck,ensure_ascii=False,indent=2));(DEST/'deck-data.js').write_text('window.ZURICH_DECK='+json.dumps(deck,ensure_ascii=False)+';\n')
 html=(SOURCE/'index.html').read_text().replace('../../site/lifescience/','../lifescience/').replace('<a href="backup.html">Backup/source slides</a>','')
+html=re.sub(r'<a\b[^>]*>Original Würzburg</a>', '', html)
 html=html.replace('<a href="deck.json">','<a href="../downloads/Zurich-DML3.pdf" download>PDF</a><a href="deck.json">')
 (DEST/'index.html').write_text(html)
 # Publish a PDF download; the editable PowerPoint remains local.
